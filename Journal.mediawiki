@@ -1,5 +1,5 @@
 <h1>&#x1F4D7; Jack Stanley's Journal</h1>
-[[https://github.com/bcb420-2021/Jack_Stanley/wiki/|<span style="color:#e19fa7">← Wiki Home</span>]]
+[[<span style="color:#e19fa7">← Wiki Home</span>|Home]]
 
 
 ## Contents
