@@ -1,6 +1,17 @@
 = &#x1F4D7; Jack Stanley's Journal
-:toc:
+:toc: macro
 :toc-placement: preamble
+:idprefix:
+:idseparator: -
+:sectanchors:
+:sectlinks:
+:sectnumlevels: 6
+:sectnums:
+:toclevels: 6
+
 https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
 
-== General Course Prep
+== https://github.com/bcb420-2021/Jack_Stanley/wiki/Journal/General_Course_Prep[General Course Prep]
+
+
+
