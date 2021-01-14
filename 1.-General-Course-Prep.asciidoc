@@ -1,4 +1,5 @@
 = 1. General Course Prep
+:notitle:
 :idprefix:
 :idseparator: -
 :sectanchors:
