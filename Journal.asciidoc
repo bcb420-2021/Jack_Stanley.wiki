@@ -1,7 +1,6 @@
 = &#x1F4D7; Jack Stanley's Journal
-
-https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
-
 :toc:
+:toc-placement: preamble
+https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
 
 == General Course Prep
