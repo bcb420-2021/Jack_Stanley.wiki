@@ -1,5 +1,5 @@
 <h1>&#x1F4D7; Jack Stanley's Journal</h1>
-[[<span style="color:#e19fa7">← Wiki Home</span>|Home]]
+[[Home|<span style="color:#e19fa7">← Wiki Home</span>]]
 
 
 ## Contents
