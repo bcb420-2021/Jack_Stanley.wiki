@@ -1,2 +1,2 @@
 # Jack Stanley's Journal
-&#x1F4D7
+&#x1F4D7;
