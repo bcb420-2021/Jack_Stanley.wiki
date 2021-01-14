@@ -3,4 +3,4 @@
 
 
 ## Contents
-1. General Course Prep
+1. [General Course Prep](https://github.com/bcb420-2021/Jack_Stanley/wiki/1.-General-Course-Prep)
