@@ -3,4 +3,4 @@
 
 __TOC__
 
-<h3>General Course Prep</h3>
+<h2>General Course Prep</h2>
