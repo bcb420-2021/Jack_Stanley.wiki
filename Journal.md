@@ -1,6 +1,5 @@
 <h1>&#x1F4D7; Jack Stanley's Journal</h1>
-[[Home|<span style="color:#e19fa7">← Wiki Home</span>]]
-
+[← Wiki Home](Home)
 __TOC__
 
 <h3>1. General Course Prep</h3>
