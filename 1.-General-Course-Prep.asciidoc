@@ -1,4 +1,4 @@
-= 1.
+= 1. General Course Prep
 :idprefix:
 :idseparator: -
 :sectanchors:
@@ -6,9 +6,10 @@
 :sectnumlevels: 6
 :sectnums:
 :toc: preamble
-:toclevels: 6
+:toclevels: 3
+:toc-title: Contents
 
+https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
 
-
-== General Course Prep
+== sd
 === Test
