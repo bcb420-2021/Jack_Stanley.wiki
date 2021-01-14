@@ -5,7 +5,7 @@
 :sectlinks:
 :sectnumlevels: 6
 :sectnums:
-:toc: macro
+:toc: preamble
 :toclevels: 6
 :toc-title:
 
