@@ -1,11 +1,13 @@
 = &#x1F4D7; Jack Stanley's Journal
-:toc:
-:toc-placement: preamble
+:idprefix:
+:idseparator: -
 :sectanchors:
 :sectlinks:
 :sectnumlevels: 6
 :sectnums:
+:toc: macro
 :toclevels: 6
+:toc-title:
 
 https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
 
