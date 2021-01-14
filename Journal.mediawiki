@@ -3,4 +3,4 @@
 
 __TOC__
 
-1. [General Course Prep](https://github.com/bcb420-2021/Jack_Stanley/wiki/1.-General-Course-Prep)
+<h3>General Course Prep</h3>
