@@ -21,3 +21,20 @@ This message shows that your installation appears to be working correctly.
 Now if you open the Docker application from the start menu, you should be able to see a <code>hello-world</code> container in the list of containers.   
 === Results ===
 === Conclusion ===
+
+== 1.1 Installing R and RStudio ==
+* Date started: 01/14/2021
+* Date completed: 01/14/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-install.html
+=== Objective ===
+The goal of this module is to set up R and the RStudio IDE in an easily accessible manner.
+=== Process ===
+While it is best practice to use a container framework like Docker, I already have R and RStudio installed on my machine, and the installation process is quite easy. Simply download [https://cran.r-project.org/| R] and [https://rstudio.com/| RStudio] from their respective hosts and install them (it's best to install R prior to RStudio). Make sure you know where the working directory is by typing <code>getwd()</code> into the console in RStudio. Finally, go through some of the tasks involving the <code>seqinr</code> package given in the above reference material.
+=== Results ===
+<u>Task 1</u>: R has been installed on my machine.
+
+<u>Task 2</u>: RStudio has been installed and configured on my machine</u>
+
+<u>Task 3</u>:
+=== Conclusions ===
+For this class, I will be using the Docker installation of R and RStudio, which is explained in section [1.2]
