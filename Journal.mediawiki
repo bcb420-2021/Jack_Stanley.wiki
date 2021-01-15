@@ -1,6 +1,8 @@
-
+= Jack Stanley's Journal =
 
 [[Home|← Wiki Home]]
+
+I will be using MediaWiki syntax for this journal, as it is familiar from BCH441.
 
 === [[1.-General-Course-Prep|1. General Course Prep]] ===
 
