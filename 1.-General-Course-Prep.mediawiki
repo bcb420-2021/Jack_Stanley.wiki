@@ -8,6 +8,7 @@ __TOC__
 * Date completed: 01/14/2021
 * Reference: https://docker-curriculum.com/
 === Objective ===
+The goal of this module is to install and set up Docker. We will be using a supplied BCB420 Docker image. Docker is a very useful framework for packaging dependencies and ensuring compatibility. We will be using R with Docker.
 === Process ===
 === Results ===
 === Conclusion ===
