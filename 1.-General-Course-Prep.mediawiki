@@ -21,9 +21,10 @@ Simply read through the linked notes and work through the short tasks. The main 
 
 <u>Task 1</u>: I have created my Wiki page and read through the given notes.
 
-</u>Task 2</u>: I have given some relevant personal info on my Wiki home page, and I have created my journal (which I am currently typing in). I also added a copyright statement (CC license) in my footer that will be instantiated on each page that I create.
+</u>Task 2</u>: I have given some relevant personal info on my Wiki home page, and I have created my Journal (which I am currently typing in). I also added a copyright statement (CC license) in my footer that will be instantiated on each page that I create.
 
 <b>Journaling</b>
 
-I have read through the linked notes; it is all very familiar from BCH441 :).
+I have read through the linked notes and set up my journal to my liking; it is all very familiar from BCH441 :). I decided to use MediaWiki syntax again, as it seems more feature rich than Github Markdown.
 === Conclusion ===
+My Wiki and Journal have been set up; I will use this frequently to keep track of my thoughts and keep a general record of the course.
