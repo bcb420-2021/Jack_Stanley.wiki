@@ -20,7 +20,7 @@ This message shows that your installation appears to be working correctly.
 </pre>
 Now if you open the Docker application from the start menu, you should be able to see a <code>hello-world</code> container in the list of containers.
 
-Next, open Windows Power Shell and type <code>cd C:\Users\jacks\Documents\BCB420</code> (or wherever your current course directory is located). With this directory selected, enter the following command:
+Next, open Windows Power Shell and type <code>cd C:\Users\jacks\Documents\BCB420</code> (or wherever your current course directory is located). With this directory selected, enter the command below. Note that I set my own password but I didn't include it here ;).
 <pre>
 docker run -e PASSWORD=changeit --rm `
   -v ${PWD}:/home/rstudio/projects -p 8787:8787 `
