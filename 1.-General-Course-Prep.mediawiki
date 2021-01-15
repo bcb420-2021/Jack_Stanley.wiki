@@ -1,1 +1,1 @@
-== 1.1 Wiki Editing and Journaling ==
+= 1.1 Wiki Editing and Journaling =
