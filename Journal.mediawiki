@@ -1,5 +1,3 @@
-= Jack Stanley's Journal =
-
 [[Home|← Wiki Home]]
 
 == Modules ==
