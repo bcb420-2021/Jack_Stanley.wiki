@@ -37,4 +37,4 @@ While it is best practice to use a container framework like Docker, I already ha
 
 <u>Task 3</u>:
 === Conclusions ===
-For this class, I will be using the Docker installation of R and RStudio, which is explained in section [[2.-R-Basics#22_Docker| 2.2]]
+For this class, I will be using the Docker installation of R and RStudio, which is explained in section [[2.-R-Basics#22_Docker| 2.2]]. It carries many advantages and often prevents annoyances such as broken packages or misplaced dependencies.
