@@ -1,3 +1,4 @@
+<i>Note: most of the contents of this module are quite similar to BCH441, so I will go through this rather quickly.
 __TOC__
 
 == 1.2 Plagiarism and Academic Integrity ==
