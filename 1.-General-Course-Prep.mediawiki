@@ -16,6 +16,12 @@ Simply read through the linked notes, then work through the task. Visit these si
 * [http://advice.writing.utoronto.ca/using-sources/quotations/|Quoting (UofT Writing Advice)]
 * [http://advice.writing.utoronto.ca/using-sources/paraphrase/|Paraphrasing and Summarizing (UofT Writing Advice)]
 * [http://advice.writing.utoronto.ca/using-sources/documentation/|Standard Documentation formats (UofT Writing Advice)]
+=== Results ===
+<u>Task 1</u>: Practice with the following reference formats.
+# Procedure in the methods section of a journal article, APA format:
+# StackOverflow reference:
+# Classmate's Journal:
+
 === Conclusion ===
 
 == 1.1 Wiki Editing and Journaling ==
