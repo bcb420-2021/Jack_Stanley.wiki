@@ -1,5 +1,11 @@
-_TOC_
+__TOC__
 
-= 1.2 Plagiarism and Academic Integrity =
+== 1.2 Plagiarism and Academic Integrity ==
+=== Objective ===
+=== Process ===
+=== Conclusion ===
 
-= 1.1 Wiki Editing and Journaling =
+== 1.1 Wiki Editing and Journaling ==
+=== Objective ===
+=== Process ===
+=== Conclusion ===
