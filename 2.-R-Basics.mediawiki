@@ -25,9 +25,14 @@ Next, open Windows Power Shell and type <code>cd C:\Users\jacks\Documents\BCB420
 docker run -e PASSWORD=changeit --rm `
   -v ${PWD}:/home/rstudio/projects -p 8787:8787 `
   risserlin/bcb420-base-image:winter2021
-</pre>    
+</pre>
+To get your "Dockerized" RStudio session, simply go to <code>http://localhost:8787/</code> in your web browser. The username is <code>rstudio</code>.    
 === Results ===
+<u>Task 1</u>: Docker has been successfully installed and configured!
+
+<u>Task 2</u>: I was also able to successfully create an R notebook and find all the files waiting for me in the directory I specified. Sweet!
 === Conclusion ===
+This is my first time using Docker, but it appears pretty seamless at first glance. The start-up process also seems pretty intuitive, and almost as convenient as running native R and RStudio. 
 
 == 2.1 Installing R and RStudio ==
 * Date started: 01/14/2021
@@ -42,6 +47,6 @@ While it is best practice to use a container framework like Docker, I already ha
 
 <u>Task 2</u>: RStudio has been installed and configured on my machine</u>
 
-<u>Task 3</u>:
+<u>Task 3</u>: <i>Will complete this later when I work through the other R review units</i>
 === Conclusions ===
 For this class, I will be using the Docker installation of R and RStudio, which is explained in section [[2.-R-Basics#22_Docker| 2.2]]. It carries many advantages and often prevents annoyances such as broken packages or misplaced dependencies.
