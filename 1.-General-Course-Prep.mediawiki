@@ -19,6 +19,7 @@ Simply read through the linked notes, then work through the task. Visit these si
 === Results ===
 <u>Task 1</u>: Practice with the following reference formats.
 # Procedure in the methods section of a journal article, APA format:
+Grill, Warren M.; Snyder, Andrea N.; Miocinovic, Svjetlana Deep brain stimulation creates an informational lesion of the stimulated nucleus, NeuroReport: May 19th, 2004 - Volume 15 - Issue 7 - p 1137-1140 
 # StackOverflow reference:
 # Classmate's Journal:
 
