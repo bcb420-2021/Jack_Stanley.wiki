@@ -1,6 +1,5 @@
 [[Journal| ← Journal]]
 
-<i>Note: most of the contents of this module are quite similar to BCH441, so I will go through it rather quickly.</i>
 __TOC__
 
 == 2.2 Docker ==
