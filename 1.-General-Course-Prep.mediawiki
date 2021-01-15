@@ -18,10 +18,12 @@ Briefly review MediaWiki syntax and best practices for Wiki editing. Review conc
 Simply read through the linked notes and work through the short tasks. The main gist of the notes is just setting up the wiki and starting the journal.
 === Results ===
 <b>Wiki Editing</b>
+
 <u>Task 1</u>: I have created my Wiki page and read through the given notes.
 
 </u>Task 2</u>: I have given some relevant personal info on my Wiki home page, and I have created my journal (which I am currently typing in). I also added a copyright statement (CC license) in my footer that will be instantiated on each page that I create.
 
 <b>Journaling</b>
+
 I have read through the linked notes; it is all very familiar from BCH441 :).
 === Conclusion ===
