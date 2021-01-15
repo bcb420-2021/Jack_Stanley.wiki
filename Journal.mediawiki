@@ -1,11 +1,4 @@
-= &#x1F4D7; Jack Stanley's Journal
-:idprefix:
-:idseparator: -
-:sectanchors:
-:sectlinks:
-:sectnumlevels: 6
-:sectnums:
-:toclevels: 6
+
 
 https://github.com/bcb420-2021/Jack_Stanley/wiki[← Wiki Home]
 
