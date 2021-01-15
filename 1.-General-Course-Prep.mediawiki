@@ -10,8 +10,12 @@ __TOC__
 === Objective ===
 Review concepts of proper acknowledgement and citation. Review concepts of academic integrity.
 === Process ===
-Simply read through the linked notes, then work through the task. Visit these sites and study the contents:
-* [[https://www.academicintegrity.utoronto.ca/smart-strategies/|Smart Strategies (OSAI)]]
+Simply read through the linked notes, then work through the task. Visit these sites and study their contents:
+* [https://www.academicintegrity.utoronto.ca/smart-strategies/|Smart Strategies (OSAI)]
+* [http://advice.writing.utoronto.ca/using-sources/how-not-to-plagiarize/|How Not to Plagiarize (UofT Writing Advice)]
+* [http://advice.writing.utoronto.ca/using-sources/quotations/|Quoting (UofT Writing Advice)]
+* [http://advice.writing.utoronto.ca/using-sources/paraphrase/|Paraphrasing and Summarizing (UofT Writing Advice)]
+* [http://advice.writing.utoronto.ca/using-sources/documentation/|Standard Documentation formats (UofT Writing Advice)]
 === Conclusion ===
 
 == 1.1 Wiki Editing and Journaling ==
