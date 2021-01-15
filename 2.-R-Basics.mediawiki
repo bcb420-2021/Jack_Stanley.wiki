@@ -25,7 +25,7 @@ docker run -e PASSWORD=changeit --rm `
   -v ${PWD}:/home/rstudio/projects -p 8787:8787 `
   risserlin/bcb420-base-image:winter2021
 </pre>
-To get your "Dockerized" RStudio session, simply go to <code>http://localhost:8787/</code> in your web browser. The username is <code>rstudio</code>.    
+To get your "Dockerized" RStudio session, simply go to <code>http://localhost:8787/</code> in your web browser. The username is <code>rstudio</code>. Try to create a few notebooks and locate these files in your file browser on your desktop. There should be a seamless file transfer between Docker and the rest of your machine.    
 === Results ===
 <u>Task 1</u>: Docker has been successfully installed and configured!
 
