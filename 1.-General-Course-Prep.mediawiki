@@ -19,11 +19,19 @@ Simply read through the linked notes, then work through the task. Visit these si
 === Results ===
 <u>Task 1</u>: Practice with the following reference formats.
 # Procedure in the methods section of a journal article, APA format:
-** Grill, Warren M.; Snyder, Andrea N.; Miocinovic, Svjetlana Deep brain stimulation creates an informational lesion of the stimulated nucleus, NeuroReport: May 19th, 2004 - Volume 15 - Issue 7 - p 1137-1140 
+## Grill, Warren M.; Snyder, Andrea N.; Miocinovic, Svjetlana Deep brain stimulation creates an informational lesion of the stimulated nucleus, NeuroReport: May 19th, 2004 - Volume 15 - Issue 7 - p 1137-1140 
+## (Grill, 2004, "Materials and Methods" section), in text citation
 # StackOverflow reference:
+## Question: how to find the mode for multiple character types in R?
+## URL: https://stackoverflow.com/questions/2547402/how-to-find-the-statistical-mode
+## Credit to user: [https://stackoverflow.com/users/169947/ken-williams| Ken Williams]
+## <code> Mode <- function(x) {ux <- unique(x); ux[which.max(tabulate(match(x, ux)))]}</code>
 # Classmate's Journal:
+## This observation was made in <i>John Smith's</i> Journal (would include link to the spot I referenced):
+## <i>Observation here</i>
 
 === Conclusion ===
+A good overview of academic integrity and methods for proper citation. This is naturally an important section that I will surely return to.
 
 == 1.1 Wiki Editing and Journaling ==
 * Date started: 01/14/2021
