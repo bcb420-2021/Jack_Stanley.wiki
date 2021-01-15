@@ -3,6 +3,15 @@
 <i>Note: most of the contents of this module are quite similar to BCH441, so I will go through it rather quickly.</i>
 __TOC__
 
+== 1.3 Docker ==
+* Date started: 01/14/2021
+* Date completed: 01/14/2021
+* Reference: https://docker-curriculum.com/
+=== Objective ===
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
 == 1.2 Plagiarism and Academic Integrity ==
 * Date started: 01/14/2021
 * Date completed: 01/14/2021
@@ -29,7 +38,6 @@ Simply read through the linked notes, then work through the task. Visit these si
 # Classmate's Journal:
 ## This observation was made in <i>John Smith's</i> Journal (would include link to the spot I referenced):
 ## <i>Observation here</i>
-
 === Conclusion ===
 A good overview of academic integrity and methods for proper citation. This is naturally an important section that I will surely return to.
 
