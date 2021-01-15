@@ -3,7 +3,7 @@
 <i>Note: most of the contents of this module are quite similar to BCH441, so I will go through it rather quickly.</i>
 __TOC__
 
-== 1.2 Docker ==
+== 2.2 Docker ==
 * Date started: 01/14/2021
 * Date completed: 01/14/2021
 * Reference: https://docker-curriculum.com/
@@ -22,7 +22,7 @@ Now if you open the Docker application from the start menu, you should be able t
 === Results ===
 === Conclusion ===
 
-== 1.1 Installing R and RStudio ==
+== 2.1 Installing R and RStudio ==
 * Date started: 01/14/2021
 * Date completed: 01/14/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-install.html
@@ -37,4 +37,4 @@ While it is best practice to use a container framework like Docker, I already ha
 
 <u>Task 3</u>:
 === Conclusions ===
-For this class, I will be using the Docker installation of R and RStudio, which is explained in section [1.2]
+For this class, I will be using the Docker installation of R and RStudio, which is explained in section [#22_Docker| 2.2]
