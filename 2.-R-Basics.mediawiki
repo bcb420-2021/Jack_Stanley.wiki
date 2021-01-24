@@ -89,7 +89,7 @@ Self-evaluation: What is the purpose of this code?
 if (! requireNamespace("seqinr", quietly = TRUE)) {
     install.packages("seqinr")
 }
-<pre>
+</pre>
 Versus simply this: <code>install.packages("seqinr")</code>?
 
 Answer: Well, the reason we check to see if the package is installed first is to prevent inadvertently downloading the same package over and over again. That way, if we already had <code>seqinr</code> installed, we would avoid downloading again. It's more efficient this way.
