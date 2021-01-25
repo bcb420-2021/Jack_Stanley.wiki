@@ -1,19 +1,5 @@
 [[Journal| ← Journal]]
 
-<pre>
-numbers <- c(16, 20, 3, 5, 9)  # The c() function collects elements into a vector
-lastNum <- tail(numbers, 1)    # Takes the last element in the vector
-
-> lastNum < 6 | lastNum > 10 # To check whether lastNum is less than 6 or greater than 10
-[1] FALSE
-
-> lastNum >= 10 & lastNum < 20 # To check whether lastNum is in the interval [10, 20)
-[1] FALSE
-
-> ((((9/7) - ((((9/7) * 10) %/% 1 )/10)) * 100) %/% 1 )^(1/3) == 2 # See the above reference URL for all these stipulations
-[1] TRUE
-</pre>
-
 __TOC__
 
 == 2.6 R Syntax ==
@@ -27,7 +13,21 @@ Read through the linked notes and follow along in an R session. Complete the giv
 === Results ===
 <u>Task 1</u>: Work through the given list of operators in an R session. Note: I did not copy the examples or their output here because the list is simply too long. I have tried them all out.
 
-<u>Task 2</u>: Write some expressions to determine if <code>lastNum</code> is less than 6 or greater than 10, then if it's on the interval [10,20), and also there's another rule with a bunch of stipulations (see the linked reference for all the stipulations):
+<u>Task 2</u>: Write some expressions to determine if <code>lastNum</code> is less than 6 or greater than 10, then if it's on the interval [10,20), and also there's another rule with a bunch of stipulations (see the linked reference for all the stipulations).
+
+<pre>
+numbers <- c(16, 20, 3, 5, 9)  # The c() function collects elements into a vector
+lastNum <- tail(numbers, 1)    # Takes the last element in the vector
+
+> lastNum < 6 | lastNum > 10 # To check whether lastNum is less than 6 or greater than 10
+[1] FALSE
+
+> lastNum >= 10 & lastNum < 20 # To check whether lastNum is in the interval [10, 20)
+[1] FALSE
+
+> ((((9/7) - ((((9/7) * 10) %/% 1 )/10)) * 100) %/% 1 )^(1/3) == 2 # See the above reference URL for all these stipulations
+[1] TRUE
+</pre>
 
 === Conclusion ===
 A pretty good overview of operators and basic syntax; I knew most of this before so this was a quick review.
