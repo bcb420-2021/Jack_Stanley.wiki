@@ -7,7 +7,6 @@ __TOC__
 * Date completed: 01/24/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-snytax.html
 === Objective ===
-<pre>*</pre>
 This will provide a basic overview of R syntax and provide examples for using operators
 === Process ===
 Read through the linked notes and follow along in an R session. Complete the given tasks.
@@ -15,6 +14,9 @@ Read through the linked notes and follow along in an R session. Complete the giv
 <u>Task 1</u>: Work through the given list of operators in an R session. Note: I did not copy the examples or their output here because the list is simply too long. I have tried them all out.
 
 <u>Task 2</u>: Write some expressions to determine if <code>lastNum</code> is less than 6 or greater than 10, then if it's on the interval [10,20), and also there's another rule with a bunch of stipulations (see the linked reference for all the stipulations):
+
+<pre>*</pre>
+
 <pre>
 numbers <- c(16, 20, 3, 5, 9)  # The c() function collects elements into a vector
 lastNum <- tail(numbers, 1)    # Takes the last element in the vector
