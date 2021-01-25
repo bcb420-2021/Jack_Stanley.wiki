@@ -11,7 +11,7 @@ Introduce the basics of R functions and discuss arguments and parameters for fun
 === Process ===
 Read through the linked notes and follow along with the given examples in RStudio. We will mostly be exploring the <code>seq</code> function.
 === Results ===
-<u>Task 1</code>: Let's explore the <code>seq()</code> function.
+<u>Task 1</u>: Let's explore the <code>seq()</code> function.
 <pre>
 ?seq
 seq(-5,3)
