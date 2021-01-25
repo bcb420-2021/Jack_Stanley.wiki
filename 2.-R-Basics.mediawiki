@@ -2,6 +2,76 @@
 
 __TOC__
 
+== 2.9 R Control Structures ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-control-structures.html
+=== Objective ===
+Introduce and explain the control structures of R and how they are used.
+=== Process ===
+Read through the linked notes, complete the tasks, and follow along with the code provided.
+=== Results ===
+=== Conclusion ===
+
+== 2.9 Lists ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-lists.html
+=== Objective ===
+Introduce R lists and the operations for lists.
+=== Process ===
+Quickly read through the linked notes, then open the <code>R-Exercise_BasicSetup</code> project in RStudio. Type <code>init()</code> into the console, and then complete the given tasks.
+=== Results ===
+<u>Task 1</u>: I have opened and am currently working through the Basic Setup R project.
+
+<u>Task 2</u>: Create a list like with data for pACYC184 following the structure for the pUC19 example but using only size, marker and ori data. The exact specifications for this list are given on the linked reference page.
+<pre>
+pUC19 <- list(size=2686, marker="ampicillin", ori="ColE1", accession="L01397", BanI=c(235, 408, 550, 1647)) # Copied from given script
+pACYC184 <- list(size=4245, marker="Tet, Cam", ori="p15A")
+pBR322 <- list(size=4361, marker="Amp, Tet", ori="ColE1" )
+
+plasmidDB <- list() # Create list
+plasmidDB[["pUC19"]] <- pUC19 # Nest list
+plasmidDB[["pACYC184"]] <- pACYC184 # Nest list
+plasmidDB[["pBR322"]] <- pBR322 # Nest list
+plasmidDB[["pACYC184"]] # Retrieve given list
+
+lapply(plasmidDB, function(x) { return(x$ori) })
+x <- unlist(lapply(plasmidDB, function(x) { return(x$size) }))
+min(x)
+</pre>
+
+Self-evaluation: Execute: <code>x <- strsplit(plasmidData$Sites, ", ")</code> and analyze the result.
+* (A) What is <code>plasmidData$Sites</code>?
+* (B) What is <code>x</code>?
+* (C) Why does <code>strsplit()</code> have a list as return value, not a vector or a data frame?
+
+Answer: 
+* (A) It is a vector filled with multiple different strings
+* (B) <code>x</code> is a list of vectors
+* (C) <code>strsplit()</code> has to collect each element it splits, and the only way to do that is in a list. It's a bit harder to that for a vector, a list is much easier.
+=== Conclusion ===
+R lists are quite versatile objects, as they are ordered collections of many other data types.
+
+== 2.8 Data Frames ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-data-frames.html
+=== Objective ===
+Introduce R data frames and explore some of their methods and uses.
+=== Process ===
+Read through the linked reference notes (fairly short) and complete the required tasks. Load the <code>R-Exercise_BasicSetup</code> project in RStudio and type <code>init()</code> into the console to begin.
+=== Results ===
+<u>Task 1</u>: Load the Basic Setup R project...then work through the directions on the linked reference.
+
+<u>Task 2</u>: The rowname of the new row of plasmidData is now "1". It should be "pMAL-p5x". Fix this.
+<pre>
+rownames(plasmidData)[rownames(plasmidData) == 1] <- "pMAL-p5x"
+</pre>
+All fixed!
+=== Conclusion ===
+Data frames are quite useful and extensible objects for holding large amounts of data; there are a lot of manipulations that can be performed and they make iterating over data quite simple.
+
 == 2.7 Scalars and Vectors ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
