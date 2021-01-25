@@ -1,7 +1,5 @@
 [[Journal| ← Journal]]
 
-<pre> > </pre>
-
 __TOC__
 
 == 2.6 R Syntax ==
