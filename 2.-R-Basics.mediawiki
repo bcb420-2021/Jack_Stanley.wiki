@@ -2,6 +2,23 @@
 
 __TOC__
 
+== 2.15 ABC-Units Setup ==
+* Date started: 01/25/2021
+* Date completed: 01/25/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-intro.html
+=== Objective ===
+This unit will simply walk through the ABC-Units R project.
+=== Process ===
+Create a new RStudio project cloned from the following git repository: https://github.com/hyginn/ABC-units. Type <code>init()</code> into the console to begin, and enter your email and student ID when prompted. Work through the <code>RPR-Introduction.R</code> file. That's it.
+=== Results ===
+<u>Task 1</u>: I have successfully cloned and set up the ABC-Units project, and I have worked through <code>RPR-Introduction.R</code>.
+
+Self-evaluation: Imagine you made a typo when you entered your eMail address and now the file <code>.myProfile.R</code> contains a mistake. How do you fix this?
+
+Answer: Simply open the <code>.myProfile.R</code> file and change the incorrect settings. Then type <code>source(".myProfile.R")</code> to overwrite the old file.
+=== Conclusion ===
+I know from BCH441 that this project contains some great examples; will refer back to it frequently.
+
 == 2.14 R Coding Style ==
 * Date started: 01/25/2021
 * Date completed: 01/25/2021
@@ -9,8 +26,11 @@ __TOC__
 === Objective ===
 Go over the basics of proper conventions in R code and learn how to write readable, maintainable code.
 === Process ===
+Read the linked notes and follow along with code examples in an RStudio session.
 === Results ===
+No real results or tasks to report here; I have worked through the linked examples.
 === Conclusion ===
+Proper style is incredibly important for coding, especially if multiple people are working on a particular script. It also prevents you from getting lost in your own code.
 
 == 2.13 Plotting ==
 * Date started: 01/24/2021
