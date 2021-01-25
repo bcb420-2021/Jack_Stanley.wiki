@@ -2,15 +2,30 @@
 
 __TOC__
 
+== 2.14 R Coding Style ==
+* Date started: 01/25/2021
+* Date completed: 01/25/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-code-style.html
+=== Objective ===
+Go over the basics of proper conventions in R code and learn how to write readable, maintainable code.
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
 == 2.13 Plotting ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-plots.html
 === Objective ===
-Will learn how to create and customize basic R plots
+Will learn how to create and customize basic R plots. Will learn about good plot design.
 === Process ===
+Read through the notes and complete the given tasks. It is important to follow along with an RStudio session to confirm the R commands.
 === Results ===
+Note: I won't be posting images of my plots here, because it will clutter up my Journal and Github Wiki does not seem to have a simple image upload function...
+
+<u>Task 1</u>: Read the "[https://bcb420-2021.github.io/R_basics/boris_docs/RPR-Plotting.pdf "Graphics in R"] note package, then load the <code>R-Exercise_BasicSetup</code> project and type <code>init()</code> into the console. Follow and work through the <code>plottingIntro.R</code> R file given in the project.
 === Conclusion ===
+There's a wealth of tools available for plotting that are built-in to R; these functions and methods are quite extensible.
 
 == 2.12 Functions ==
 * Date started: 01/24/2021
