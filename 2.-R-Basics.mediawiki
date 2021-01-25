@@ -3,11 +3,11 @@
 __TOC__
 
 == 2.6 R Syntax ==
-<pre>*</pre>
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-snytax.html
 === Objective ===
+<pre>*</pre>
 This will provide a basic overview of R syntax and provide examples for using operators
 === Process ===
 Read through the linked notes and follow along in an R session. Complete the given tasks.
