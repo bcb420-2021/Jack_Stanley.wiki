@@ -13,7 +13,7 @@ Simply read through the linked notes and follow along with the commands in an RS
 === Results ===
 <u>Task 1</u>: I have worked through and typed out each of the help commands in my own RStudio session.
 
-<u>Task 2</u>: Read the following: [http://adv-r.had.co.nz/Reproducibility.html| "How to write a reproducible example" ] and [https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example| "How to make a great R reproducible example"]. I have read through these pages.
+<u>Task 2</u>: Read the following: [http://adv-r.had.co.nz/Reproducibility.html "How to write a reproducible example" ] and [https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example "How to make a great R reproducible example"]. I have read through these pages.
 
 Self-evaluation: Is the <code>apropos()</code> command case-sensitive?
 
