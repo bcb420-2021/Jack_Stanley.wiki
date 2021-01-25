@@ -29,9 +29,7 @@ lastNum <- tail(numbers, 1)    # Takes the last element in the vector
 </pre>
 
 <pre>
-*
-<
->
+*<>
 </pre>
 
 === Conclusion ===
