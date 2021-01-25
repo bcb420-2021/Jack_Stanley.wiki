@@ -1,6 +1,7 @@
 [[Home|← Wiki Home]]
 
 == Modules ==
+=== [[3.-Bioinformatics-Basics|3. Bioinformatics Basics]]
 === [[2.-R-Basics|2. R Basics]] ===
 === [[1.-General-Course-Prep|1. General Course Prep]] ===
 
