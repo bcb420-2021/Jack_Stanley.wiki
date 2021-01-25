@@ -2,6 +2,66 @@
 
 __TOC__
 
+== 2.7 Scalars and Vectors ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-scalars.html
+=== Objective ===
+Introduce the concepts of scalars, vectors, and matrices in R, and learn about various methods of for subsetting. 
+=== Process ===
+Read through the linked reference notes, then open the <code>R-Exercise_BasicSetup</code> project in RStudio. Type <code>init()</code> into the console. Work through the file and complete the given tasks.
+=== Results ===
+Note: I won't be pasting long code outputs for the tasks here. I am working through the files in an RStudio session.
+
+<u>Task 1</u>: Scalars; I have worked through the R file and the notes given in the reference. 
+
+<u>Task 2</u>: Vectors; You are adding the length of the vector to itself, thereby extending its length (this is the essence of the Fibonacci series).
+
+<u>Task 3</u>: Matrices; Here's an example of subsetting a matrix:
+<pre>
+m[1,] # first row
+m[, 2] # second column
+m[3, 2] # element at row == 3, column == 2
+m[3:4, 1:2] # submatrix: rows 3 to 4 and columns 1 to 2
+</pre>
+
+Self-evaluation: Within the square brackets of a matrix the order is [, ], but what about slices of a 3D matrix? Is it [, , ] or [, , ]?
+
+Answer: 
+<pre>
+x <- 1:9
+dim(x) <- c(3,1,3)
+x
+, , 1
+
+     [,1]
+[1,]    1
+[2,]    2
+[3,]    3
+
+, , 2
+
+     [,1]
+[1,]    4
+[2,]    5
+[3,]    6
+
+, , 3
+
+     [,1]
+[1,]    7
+[2,]    8
+[3,]    9
+
+x[2, 1, 1]
+[1] 2
+x[1, 1, 2]
+[1] 4
+</pre>
+The order is <code>[<rows>, <columns> ,<slices>]</code>
+=== Conclusion ===
+Again, a nice overview of important data types in R. Nothing too new for me, but it was a nice review.
+
 == 2.6 R Syntax ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
