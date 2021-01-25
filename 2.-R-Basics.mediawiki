@@ -28,7 +28,7 @@ lastNum <- tail(numbers, 1)    # Takes the last element in the vector
 [1] TRUE
 </pre>
 
-<pre>*<></pre>
+<pre>*</pre>
 
 === Conclusion ===
 A pretty good overview of operators and basic syntax; I knew most of this before so this was a quick review.
