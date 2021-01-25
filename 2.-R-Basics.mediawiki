@@ -1,6 +1,6 @@
 [[Journal| ← Journal]]
 
-<code> <</code>
+<pre> > </pre>
 
 __TOC__
 
