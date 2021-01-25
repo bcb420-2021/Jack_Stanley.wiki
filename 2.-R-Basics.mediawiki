@@ -2,6 +2,19 @@
 
 __TOC__
 
+== 2.12 Functions ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-functions.html
+=== Objective ===
+Introduce the basics of R functions and discuss arguments and parameters for functions. I will also practice writing some of my own functions.
+=== Process ===
+Read through the linked notes (fairly short) and follow along with the given examples in RStudio.
+=== Results ===
+No real results to report here; I have read through the notes and followed the code examples.
+=== Conclusion ===
+Obviously R functions have a myriad of uses; you can use them to bundle multiple operations at once, and most importantly to produce a specific output given a specific input. They can be used with all data types as input and output.
+
 == 2.11 R Control Structures ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
@@ -28,6 +41,23 @@ txt
 </pre>
 === Conclusion ===
 These loops and control structures are obviously incredibly powerful, and have numerous uses.
+
+== 2.10 Subsetting ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-subsetting.html
+=== Objective ===
+Introduce the principles of subsetting and practice these principles on some example data.
+=== Process ===
+Look through the referenced notes and work through the tasks and examples. Load the <code>R-Exercise_BasicSetup</code> project and type <code>init()</code> into the console. The notes here are relatively short.
+=== Results ===
+<u>Task 1</u>: I have loaded the Basic Setup project and have worked through the given examples.
+
+<u>Task 2</u>: I have worked through the <code>subsettingPractice.R</code> file and gone through the examples.
+
+No specific results to report here...
+=== Conclusion ===
+There are a variety of methods for subsetting in R; as a side note, I had no idea that the <code>?</code> function could be used on operators too!
 
 == 2.9 Lists ==
 * Date started: 01/24/2021
