@@ -2,7 +2,35 @@
 
 __TOC__
 
-== Getting Help for R ==
+== 2.6 R Syntax ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-snytax.html
+=== Objective ===
+This will provide a basic overview of R syntax and provide examples for using operators
+=== Process ===
+Read through the linked notes and follow along in an R session. Complete the given tasks.
+=== Results ===
+<u>Task 1</u>: Work through the given list of operators in an R session. Note: I did not copy the examples or their output here because the list is simply too long. I have tried them all out.
+
+<u>Task 2</u>: Write some expressions to determine if <code>lastNum</code> is less than 6 or greater than 10, then if it's on the interval [10,20), and also there's another rule with a bunch of stipulations (see the linked reference for all the stipulations):
+<pre>
+numbers <- c(16, 20, 3, 5, 9)  # Rhe c() function collects elements into a vector
+lastNum <- tail(numbers, 1)    # Takes the last element in the vector
+
+lastNum < 6 | lastNum > 10 # To check whether lastNum is less than 6 or greater than 10
+[1] FALSE
+
+lastNum >= 10 & lastNum < 20 # To check whether lastNum is in the interval [10, 20)
+[1] FALSE
+
+((((9/7) - ((((9/7) * 10) %/% 1 )/10)) * 100) %/% 1 )^(1/3) == 2 # See the above reference URL for all these stipulations
+[1] TRUE
+</pre>
+=== Conclusion ===
+A pretty good overview of operators and basic syntax; I knew most of this before so this was a quick review.
+
+== 2.5 Getting Help for R ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-help.html
@@ -28,7 +56,7 @@ It appears to be case insensitive by default; note that we could have figured th
 === Conclusion ===
 The built-in help function in R and RStudio is quite handy, but there is also a wealth of other help options such as StackOverflow that we can use.
 
-== Console, Scripts, and Notebooks ==
+== 2.4 Console, Scripts, and Notebooks ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
 * Reference: https://bcb420-2021.github.io/R_basics/r-console.html
