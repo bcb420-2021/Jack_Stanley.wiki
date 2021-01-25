@@ -2,6 +2,27 @@
 
 __TOC__
 
+== 2.3 Setting Up R ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-setup.html
+=== Objective ===
+We will go over the basics of R projects and git version control, as well as exploring the <code>.Rprofile</code> file.
+=== Process ===
+Read through the short notes on R projects, then complete the tasks relating to setting up git and <code>/Rprofile</code> in RStudio. Read any further links if the provided notes are unclear.
+=== Results ===
+<u>Task 1</u>: Git in RStudio; Create a new project in RStudio, but select *Version Control* and enter https://github.com/hyginn/R_Exercise-BasicSetup as the Repo URL. The repository will download to your machine in your course directory. Once this is set up, type <code>init()</code> into the console to initialize the project. Now you should get an R script (yay!). Follow the directions in and work through the exercises in the file (I have successfully done this).
+
+<u>Task 2</u>: Working directory; Use the function <code>setwd()</code> to set the current working directory. In my case since I am in the "Basic Setup" project, my working directory is set to this: <code>setwd("/home/rstudio/projects/R_Exercise-BasicSetup")</code>. And to confirm simply type this into the console:
+<pre>
+> getwd()
+[1] "/home/rstudio/projects/R_Exercise-BasicSetup"
+</pre>
+
+<u>Task 3</u>: <code>.Rprofile</code>; Open this <code>.Rprofile</code> file and examine the contents. It is basically a bank of startup commands that will run when the project is opened. Don't alter this yet.
+=== Conclusion ===
+My R and RStudio environment is successfully set up! It's pretty easy to clone into a git repo in RStudio, and I have set my working directory correctly.
+
 == 2.2 Docker ==
 * Date started: 01/14/2021
 * Date completed: 01/14/2021
