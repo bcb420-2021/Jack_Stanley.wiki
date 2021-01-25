@@ -15,7 +15,7 @@ Create a new RStudio project cloned from the following git repository: https://g
 
 Self-evaluation: Imagine you made a typo when you entered your eMail address and now the file <code>.myProfile.R</code> contains a mistake. How do you fix this?
 
-Answer: Simply open the <code>.myProfile.R</code> file and change the incorrect settings. Then type <code>source(".myProfile.R")</code> to overwrite the old file.
+Answer: Simply open the <code>.myProfile.R</code> file and change the incorrect settings. Then type <code>source(".myProfile.R")</code> into the console to overwrite the old file.
 === Conclusion ===
 I know from BCH441 that this project contains some great examples; will refer back to it frequently.
 
