@@ -9,9 +9,61 @@ __TOC__
 === Objective ===
 Introduce the basics of R functions and discuss arguments and parameters for functions. I will also practice writing some of my own functions.
 === Process ===
-Read through the linked notes (fairly short) and follow along with the given examples in RStudio.
+Read through the linked notes and follow along with the given examples in RStudio. We will mostly be exploring the <code>seq</code> function.
 === Results ===
-No real results to report here; I have read through the notes and followed the code examples.
+<u>Task 1</code>: Let's explore the <code>seq()</code> function.
+<pre>
+?seq
+seq(-5,3)
+[1] -5 -4 -3 -2 -1  0  1  2  3
+seq(-2,2,by=1/3)
+[1] -2.0000000 -1.6666667 -1.3333333 -1.0000000 -0.6666667 -0.3333333  0.0000000
+[8]  0.3333333  0.6666667  1.0000000  1.3333333  1.6666667  2.0000000
+> seq(length.out=30,from=1,to=100)
+[1]   1.000000   4.413793   7.827586  11.241379  14.655172  18.068966  21.482759
+[8]  24.896552  28.310345  31.724138  35.137931  38.551724  41.965517  45.379310
+[15]  48.793103  52.206897  55.620690  59.034483  62.448276  65.862069  69.275862
+[22]  72.689655  76.103448  79.517241  82.931034  86.344828  89.758621  93.172414
+[29]  96.586207 100.000000
+</pre>
+
+<u>Task 2</u>: Make a "count down" function that counts down from the specified integer.
+<pre>
+countdown <- function(n) {
+  beginning <- n
+  count <- beginning
+  txt <- as.character(beginning)
+
+  while (count > 0) {
+    count <- count - 1
+    txt <- c(txt, count)
+  }
+  txt <- c(txt, "Lift Off!")
+  return(txt)
+}
+
+countdown(5)
+[1] "5"         "4"         "3"         "2"         "1"         "0"         "Lift Off!"
+</pre>
+
+<u>Task 3</u>: Now let's make a function that calculates "life days" remaining.
+<pre>
+myLifeDays <- function(birthday) {
+
+ if (missing(birthday)) {
+   print ("Enter your birthday as a string in \"YYYY-MM-DD\" format.")
+   return()
+ }
+ bd <- strptime(birthday, "%Y-%m-%d") # convert string to time
+ now <- format(Sys.time(), "%Y-%m-%d") # convert "now" to time
+ diff <- round(as.numeric(difftime(now, bd, unit="days")))
+ print(sprintf("This date was %d days ago.", diff))
+}
+
+myLifeDays("1932-09-25")  # Glenn Gould's birthday
+[1] "This date was 32144 days ago."
+</pre>
+
 === Conclusion ===
 Obviously R functions have a myriad of uses; you can use them to bundle multiple operations at once, and most importantly to produce a specific output given a specific input. They can be used with all data types as input and output.
 
