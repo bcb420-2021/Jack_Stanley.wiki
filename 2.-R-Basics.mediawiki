@@ -1,6 +1,8 @@
 [[Journal| ← Journal]]
-<pre>*</pre>
+
 __TOC__
+
+<pre>*</pre>
 
 == 2.6 R Syntax ==
 * Date started: 01/24/2021
