@@ -2,6 +2,16 @@
 
 __TOC__
 
+== 2.13 Plotting ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-plots.html
+=== Objective ===
+Will learn how to create and customize basic R plots
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
 == 2.12 Functions ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
