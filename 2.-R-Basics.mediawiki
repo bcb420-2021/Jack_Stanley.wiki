@@ -2,6 +2,44 @@
 
 __TOC__
 
+== Getting Help for R ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-help.html
+=== Objective ===
+Introduce the built-in RStudio help system, and explore alternatives for assistance with R.
+=== Process ===
+Simply read through the linked notes and follow along with the commands in an RStudio session. Complete the given tasks.
+=== Results ===
+<u>Task 1</u>: I have worked through and typed out each of the help commands in my own RStudio session.
+
+<u>Task 2</u>: Read the following: [http://adv-r.had.co.nz/Reproducibility.html | "How to write a reproducible example" ] and [https://stackoverflow.com/questions/5963269/how-to-make-a-great-r-reproducible-example | "How to make a great R reproducible example"]. I have read through these pages.
+
+Self-evaluation: Is the <code>apropos()</code> command case-sensitive?
+Answer: It doesn't seem to be...
+<pre>
+> apropos("^med")
+[1] "median"         "median.default" "medpolish"     
+> apropos("^MED")
+[1] "median"         "median.default" "medpolish" 
+</pre>
+It appears to be case insensitive by default; note that we could have figured this out simply by reading the documentation: <code>?apropos</code>.
+=== Conclusion ===
+The built-in help function in R and RStudio is quite handy, but there is also a wealth of other help options such as StackOverflow that we can use.
+
+== Console, Scripts, and Notebooks ==
+* Date started: 01/24/2021
+* Date completed: 01/24/2021
+* Reference: https://bcb420-2021.github.io/R_basics/r-console.html
+=== Objective ===
+Understanding the basics of script files and how to setup and organize them.
+=== Process ===
+Simply read through the linked notes (they are pretty short for this section).
+=== Results ===
+No real results to report; I have read through the linked notes.
+=== Conclusion ===
+It is almost always better to write a script as opposed to simply typing directly into the console. This way your work is preserved and much easier to follow.
+
 == 2.3 Setting Up R ==
 * Date started: 01/24/2021
 * Date completed: 01/24/2021
