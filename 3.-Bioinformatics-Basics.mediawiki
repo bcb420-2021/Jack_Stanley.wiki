@@ -2,6 +2,19 @@
 
 __TOC__
 
+== 3.3 Bioinformatics Databases ==
+* Date started: 02/01/2021
+* Date completed: 02/01/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/bioinfo-databases.html
+=== Objective ===
+Overview of the "ACID" requirements for transactional integrity of databases, and an overview of different large-scale online bioinformatics databases.
+=== Process ===
+This is a fairly short unit notes-wise, so read through the linked notes entitled "construction principles for large, multi-user, scalable database systems". Then, visit the most current [https://academic.oup.com/nar/issue/49/D1 Database Issue of NAR] and browse through the titles. Locate and read this issue: Galperin et al. (2017) The 24th annual Nucleic Acids Research database issue: a look back and upcoming changes. Nucleic Acids Res 45:D1-D11 [[https://academic.oup.com/nar/article/45/D1/D1/2770636 DOI]]. Finally visit the most current [https://academic.oup.com/nar/issue/49/W1 Web Service Issue of NAR] and read through the editorial issue as well.
+=== Results ===
+<u>Task 1</u>: I have read through the notes and various database and web service journals, including the editorial issues.
+=== Conclusion ===
+I do find it quite interesting how many different databases there are; everything from protein databases to yeast genome databases to transcript databases.
+
 == 3.2 Storing Data ==
 * Date started: 02/01/2021
 * Date completed: 02/01/2021
@@ -9,8 +22,13 @@ __TOC__
 === Objective ===
 Investigate the many methods for storing large (and small) amounts of biological data. Will be looking at JSON, data frames, and databases.
 === Process ===
+Read through the given reference notes, and follow along with any R code given. Complete the given tasks, including reading the PDF entitled "storing data for bioinformatics". Then, load the <code>ABC-Units</code> R project, and type <code>init()</code> into the console. Work through the <code>BIN-Storing_data.R</code> file.
 === Results ===
+<u>Task 1</u>: I have read through the linked notes on "storing data for bioinformatics".
+
+<u>Task 2</u>L I have worked through <code>BIN-Storing_data.R</code>. I won't be including my code outputs here, because they are fairly lengthy and could constitute a full journal page on their own...I have also completed this unit (and submitted for credit) in BCH441, so including my results on this might not be the best idea.
 === Conclusion ===
+There are a variety of methods for storing bioinformatics data; deciding which one to use really depends on the interactions between the data and how much data you need to store.
 
 == 3.1 Abstractions for Bioinformatics ==
 * Date started: 01/25/2021
