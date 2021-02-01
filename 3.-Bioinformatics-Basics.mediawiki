@@ -2,6 +2,16 @@
 
 __TOC__
 
+== 3.2 Storing Data ==
+* Date started: 02/01/2021
+* Date completed: 02/01/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/storing-data.html
+=== Objective ===
+Investigate the many methods for storing large (and small) amounts of biological data. Will be looking at JSON, data frames, and databases.
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
 == 3.1 Abstractions for Bioinformatics ==
 * Date started: 01/25/2021
 * Date completed: 02/01/2021
