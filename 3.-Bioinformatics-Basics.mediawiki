@@ -2,8 +2,17 @@
 
 __TOC__
 
-== 3.1  ==
+== 3.1 Abstractions for Bioinformatics ==
 * Date started: 01/25/2021
-* Date completed: 01/25/2021
-* Reference: 
+* Date completed: 02/01/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/abstractions.html
 === Objective ===
+Describe the concept of an "abstraction" and how these can be used to simplify and represent bioinformatics and biological ideas.
+=== Process ===
+Simply read through the given notes on "Abstractions" for Bioinformatics, and complete the given thought experiment and task.
+=== Results ===
+<u>Task 1</u>: It is common for transcription factors to stimulate or repress the expression of other transcription factors, which in turn act on the expression of more proteins. In addition, proteins that catalyze post-translational modifications can play an important role in such regulation. Assume you would like to store facts about this situation. What abstraction could you design?
+
+For a large network of different elements interacting with some (but not all) of the other elements, a graph is the optimal abstraction. You can represent interactions with edges, and the elements as nodes. You can define structure and clusters to understand associations and interactions between elements in the graph. You could use a relational data base, however this is less useful for understanding interaction and clustering.
+=== Conclusion ===
+Abstractions are obviously quite essential for representing quite complex biological concepts. Humans need a concrete way of understanding these abstract concepts.
