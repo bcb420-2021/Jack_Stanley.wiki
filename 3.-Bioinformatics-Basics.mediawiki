@@ -9,9 +9,18 @@ __TOC__
 === Objective ===
 Introduce Entrez and the services associated with NCBI databases. Will explore how to drill down to more specific searches in the Refseq Protein database.
 === Process ===
-Read through the following article on the NCBI database resources: NCBI Resource Coordinators (2021) Database Resources of the National Center for Biotechnology Information. 2020 Jan 8;48(D1):D9-D16. [https://pubmed.ncbi.nlm.nih.gov/31602479 (pmid: 31602479)]. Then, do a practice search at http://www.ncbi.nlm.nih.gov/ and type <i>mbp1</i> into the search bar. Go to the "Protein" section and look around. Now let's look at advanced searching; read the [https://www.ncbi.nlm.nih.gov/books/NBK3837/ Entrez Help Page] and learn about the various qualifiers and filters than can help us to refine our search. Now go back to the global search page and type in <code>Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]</code> to get Mbp1 proteins in baker's yeast. Look through the results. Now follow the link to the RefSeq entry [https://www.ncbi.nlm.nih.gov/protein/NP_010227.1 NP_010227.1] and explore the items on this page. On this page, we can see this interesting link called [https://www.ncbi.nlm.nih.gov/pubmed?LinkName=protein_pubmed_weighted&from_uid=6320147 "PubMed Weighted"], which finds relevant Mbp1 journal articles. Explore some of these.
-
+Read through the following article on the NCBI database resources: NCBI Resource Coordinators (2021) Database Resources of the National Center for Biotechnology Information. 2020 Jan 8;48(D1):D9-D16. [https://pubmed.ncbi.nlm.nih.gov/31602479 (pmid: 31602479)]. Then, do a practice search at http://www.ncbi.nlm.nih.gov/ and type <i>mbp1</i> into the search bar. Go to the "Protein" section and look around. Now let's look at advanced searching; read the [https://www.ncbi.nlm.nih.gov/books/NBK3837/ Entrez Help Page] and learn about the various qualifiers and filters than can help us to refine our search. Now go back to the global search page and type in <code>Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]</code> to get Mbp1 proteins in baker's yeast. Look through the results. Now follow the link to the RefSeq entry [https://www.ncbi.nlm.nih.gov/protein/NP_010227.1 NP_010227.1] and explore the items on this page. On this page, we can see this interesting link called [https://www.ncbi.nlm.nih.gov/pubmed?LinkName=protein_pubmed_weighted&from_uid=6320147 "PubMed Weighted"], which finds relevant Mbp1 journal articles. Explore some of these. Finally, look for the RefSeq entry for the HETIR Mbp1 ortholog. Explore some of those links.
 === Results ===
+<u>Task 1</u>: I have read the intro article for the NCBI system.
+
+<u>Task 2 </u>: I have clicked the "Protein" link on the results page for my <code>mbp1</code> query. We can see a lot of different protein results for a variety of different species.
+
+<u>Task 3</u>: I have read through the Entrez Help Page.
+
+<u>Task 4</u>: I have narrowed down my Mbp1 search using the following query: <code>Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]</code>. Only 3 results show up.
+
+<u>Task 5</u>:
+
 === Conclusion ===
 
 == 3.3 Bioinformatics Databases ==
