@@ -2,6 +2,38 @@
 
 __TOC__
 
+== 3.9 Discovering Differentially Expressed Genes ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/de-genes.html
+=== Objective ===
+
+== 3.8 NCBI GEO Gene Expression Database ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/geo.html
+=== Objective ===
+This unit will introduce the GEO mRNA expression database, and how to utilize its contents effectively.
+=== Process ===
+Read through the brief intro notes on the linked reference. Then, read the following [https://www.ncbi.nlm.nih.gov/pubmed/27008011 article on the "Gene Expression Omnibus Database" (GEO)]. Make sure to follow along on the actual [https://www.ncbi.nlm.nih.gov/geo/ GEO database site].
+=== Results ===
+<u>Task 1</u>: I have read through the linked journal article about the GEO database, and I followed along on the site for each example.
+=== Conclusion ===
+GEO is a pretty useful database that I did not know existed prior to this unit; a bit of a learning curve, but certainly very useful for gathering all sorts of expression data.
+
+== 3.7 Expression Analysis ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/expression-analysis.html
+=== Objective ===
+Will introduce RNAseq methods and concepts related to interpreting data involving mRNA levels in a cell.
+=== Process ===
+Read the intro notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-EXPR-Analysis.pdf measuring gene expression levels]. Note anything particularly strange or interesting. That's it!
+=== Results ===
+<u>Task 1</u>: I have read through the linked notes on analyzing and interpreting mRNA levels.
+=== Conclusion ===
+I knew most of this from my biochem courses, but it was a good overview of the SAM/BAM file format.
+
 == 3.6 Data Integration ==
 * Date started: 02/16/2021
 * Date completed: 02/16/2021
@@ -9,8 +41,17 @@ __TOC__
 === Objective ===
 Introduce the concept of data integration (from many disparate data sources). Will demonstrate Entrez, UniProt, and BioMart, and will learn ID mapping techniques using R.
 === Process ===
+Read the introductory notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-Data_integration.pdf concepts and approaches to data integration in bioinformatics]. Then go to the [https://www.uniprot.org/mapping/ UniProt ID mapping site] and enter <code>NP_010227</code> with options "RefSeq Protein" to "UniProtKB" selected. Open the ABC-units RStudio project and type <code>init()</code> into the console. Open the <code>BIN-Data_integration.R</code> and work through the contents. Finally, go to the [https://bioconductor.org/packages/release/bioc/html/biomaRt.html bioconductor page] and work through the given tutorial. Read any of the supplemental notes on the linked reference page.
 === Results ===
+<u>Task 1</u>: I have read through the given notes on data integration in bioinformatics.
+
+<u>Task 2</u>: After visiting uniprot and looking up <code>NP_010227</code>, we have indeed retrieved the [https://www.uniprot.org/uniprot/P39678 correct identifier for Mbp1].
+
+<u>Task 3</u>: I have worked through the examples given in <code>BIN-Data_integration.R</code>. The results are too long and verbose to reproduce here, but it was mainly concerned with unique identifiers and queries associated with them.
+
+<u>Task 4</u>: I have successfully worked through the bioconductor tutorial.
 === Conclusion ===
+In order to make all of these integrations work with many different databases, it is clear that unique identifiers are of the utmost importance, and powerful search tools that integrate all these databases are also necessary.
 
 == 3.5 Miscellaneous Databases ==
 * Date started: 02/16/2021
