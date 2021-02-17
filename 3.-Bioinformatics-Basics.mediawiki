@@ -19,9 +19,13 @@ Read through the following article on the NCBI database resources: NCBI Resource
 
 <u>Task 4</u>: I have narrowed down my Mbp1 search using the following query: <code>Mbp1[protein name] AND "Saccharomyces cerevisiae"[organism]</code>. Only 3 results show up.
 
-<u>Task 5</u>:
+<u>Task 5</u>: Looking at the RefSeq page for [https://www.ncbi.nlm.nih.gov/protein/NP_010227.1 NP_010227.1], we can see lots of structure and sequence information. Nothing to specific to note here.
 
+<u>Task 6</u>: Going to the "PubMed Weighted" page, we can see all sorts of journals referencing Mbp1; we can broaden our search by looking at all articles with Mbp1 in the title, too. There are a variety of other qualifiers we can add to our search as well.
+
+<u>Task 7</u>: I have also gone to my HETIR Mbp1 protein ortholog in RefSeq; it doesn't have a specific name, but the information is pretty similar to what I've already seen.
 === Conclusion ===
+The NCBI system is quite vast, and allows for quick and accurate searching of proteins and genes. This was a good refresher.
 
 == 3.3 Bioinformatics Databases ==
 * Date started: 02/01/2021
