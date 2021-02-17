@@ -2,6 +2,33 @@
 
 __TOC__
 
+== 3.6 Data Integration ==
+* Date started: 02/16/2021
+* Date completed: 02/16/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/data-integration.html
+=== Objective ===
+Introduce the concept of data integration (from many disparate data sources). Will demonstrate Entrez, UniProt, and BioMart, and will learn ID mapping techniques using R.
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
+== 3.5 Miscellaneous Databases ==
+* Date started: 02/16/2021
+* Date completed: 02/16/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/misc-databases.html
+=== Objective ===
+This module will simply provide an overview of various databases used for bioinformatics.
+=== Process ===
+On the "Yeast Genome" database, access the [https://www.yeastgenome.org/locus/S000002214 information page for Mbp1]. Browse around this page, including the "Protein" tab. Next, go to the "Downloads" section of this site, and follow the directions on the linked reference to download some selected information. Next, review the following [https://www.ncbi.nlm.nih.gov/pubmed/27924014 article about the STRING database]. Now, actually go to the [https://string-db.org/ STRING database] and search for yeast Mbp1 interactions. Explore these interactions, and the various pieces of information that the edges of the graph link together.
+=== Results ===
+<u>Task 1</u>: I have looked up Mbp1 on the Yeast Database; I have thoroughly explored the information contained on this page.
+
+<u>Task 2</u>: After pasting the list of genes into the GO search tool, the downloaded format is a tab-delimited file that I could probably parse using R to separate everything. 
+
+<u>Task 3</u>: I have looked through the STRING database entry for Mbp1 pretty thoroughly; there is a lot of info presented here in a fairly dense fashion.
+=== Conclusion ===
+It certainly seems that there is a large variety of specific databases, for organisms and specific biological process (like interactions). I'm sure there are many more than are presented here.
+
 == 3.4 The NCBI Database and Services ==
 * Date started: 02/16/2021
 * Date completed: 02/16/2021
