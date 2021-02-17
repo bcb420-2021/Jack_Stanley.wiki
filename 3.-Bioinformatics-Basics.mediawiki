@@ -2,6 +2,31 @@
 
 __TOC__
 
+== 3.11 GEO2R ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/geo2r.html
+=== Objective ===
+Will learn how to download and annotate GEO data, and how to perform expression analysis in R.
+=== Process ===
+Load the ABC-units project in RStudio, then type <code>init()</code> into the console. Open the <code>RPR-GEO2R.R</code> and work through the contents.
+=== Results ===
+<u>Task 1</u>:
+=== Conclusion ===
+
+== 3.10 Multiple Testing and Significance ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/Bioinfo_Basics/multiple-testing.html
+=== Objective ===
+Will introduce concepts of "Family Wise Error Rate" and "False Discovery Rate". Will go over theory and some examples.
+=== Process ===
+Just read through the linked notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-EXPR-Multiple_testing.pdf multiple testing]; note anything particularly interesting in surprising.
+=== Results ===
+<u>Task 1</u>: I have read through the linked notes; no real results to report here. Pretty short note packet.
+=== Conclusion ===
+FDR certainly seems to be very widely applicable, and is very important to keep in mind when dealing with lots of data but potentially few hits. A large FDR could render an experiment nearly useless.
+
 == 3.9 Discovering Differentially Expressed Genes ==
 * Date started: 02/17/2021
 * Date completed: 02/17/2021
@@ -13,8 +38,9 @@ First, read the intro notes on [https://bcb420-2021.github.io/Bioinfo_Basics/bor
 === Results ===
 <u>Task 1</u>: I have read through the linked intro notes.
 
-<u>Task 2</u>
+<u>Task 2</u>: Entering <code>"cell cycle"[ti] AND "saccharomyces cerevisiae"[organism]</code> into the GEO database search yielded [https://www.ncbi.nlm.nih.gov/sites/GDSbrowser?acc=GDS2347 this dataset]. Then I [https://www.ncbi.nlm.nih.gov/geo/geo2r/?acc=GSE3635 analyzed these samples with GEO2R]. After assigning each sample to specific timepoints, it seems that the means are indeed aligned between the groups. I couldn't see Mbp1 or Swi6 as a top differentially expressed gene after the first analysis. After re-grouping into A and B, now we can see Mbp1 but not Swi6. After entering <code>(Mbp1 OR Swi6 OR Swi4 OR Nrm1 OR Cln1 OR Clb6 OR Act1 OR Alg9) AND GSE3635</code> into the [https://www.ncbi.nlm.nih.gov/geoprofiles GEO Profiles] search page and clicking on the Mbp1 entry, it is fairly safe to conclude this this is indeed a cell cycle gene. Interestingly, it seems to be expressed at specific times in the cell cycle.
 === Conclusion ===
+This was a very thorough tutorial of using GEO and GEO2r to find genes with differential expression at specific times.
 
 == 3.8 NCBI GEO Gene Expression Database ==
 * Date started: 02/17/2021
