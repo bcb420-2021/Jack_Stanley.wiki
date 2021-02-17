@@ -7,6 +7,14 @@ __TOC__
 * Date completed: 02/17/2021
 * Reference: https://bcb420-2021.github.io/Bioinfo_Basics/de-genes.html
 === Objective ===
+Use GEO tools to evaluate differentially expressed genes.
+=== Process ===
+First, read the intro notes on [https://bcb420-2021.github.io/Bioinfo_Basics/boris_docs/BIN-EXPR-DE.pdf using high throughput data to uncover differentially expressed genes]. Next, work through the given instructions on the reference page to search for and analyze relevant expression datasets on GEO (the instructions are too long to reproduce here, look a the linked reference).
+=== Results ===
+<u>Task 1</u>: I have read through the linked intro notes.
+
+<u>Task 2</u>
+=== Conclusion ===
 
 == 3.8 NCBI GEO Gene Expression Database ==
 * Date started: 02/17/2021
