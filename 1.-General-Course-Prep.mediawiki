@@ -3,6 +3,43 @@
 <i>Note: most of the contents of this module are quite similar to BCH441, so I will go through it rather quickly.</i>
 __TOC__
 
+== 1.6 Information Sources for Bioinformatics ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/General_course_prep/information-sources-for-bioinformatics.html
+=== Objective ===
+This is simply an overview/list of services where information and help can be obtained on a wide variety of bioinformatics topics.
+=== Process ===
+First, read the intro notes on [https://bcb420-2021.github.io/General_course_prep/boris_docs/FND-BIN-Concepts.pdf bioinformatics concepts] and [https://bcb420-2021.github.io/General_course_prep/boris_docs/BIN-Info_sources.pdf information sources for bioinformatics]. Next, go to the [https://academic.oup.com/nar Nucleic Acids Research Journal (NAR)] and find a database and service that seems interesting. Look around it for a little bit to get familiar. Finally, visit the following bioinformatics and statistics resource sites, and poke around a bit:
+*[https://www.biostars.org/ BioStars]
+*[https://www.reddit.com/r/bioinformatics/ Reddit]
+*[https://stat.ethz.ch/mailman/listinfo/r-help R-help]
+*[https://stackoverflow.com/questions/tagged/r Stack Overflow]
+*[https://www.bioconductor.org/help/support/ BioConductor Support]
+*[https://stats.stackexchange.com/ Cross Validated]
+=== Results ===
+<u>Task 1</u>: I have read the linked intro notes on bioinformatics concepts and information sources.
+<u>Task 2</u>: I have found a fairly interesting database on NAR...[https://academic.oup.com/nar/article/48/D1/D40/5552060 CFEA: a cell-free epigenome atlas in human diseases].
+<u>Task 3</u>: I have poked through those linked bioinformatics/comp-sci/stats resources.
+=== Conclusion ===
+There is certainly a plethora of services and help sites available for bioinformatics; it's definitely a good idea to be as familiar with as many of them as possible.
+
+== 1.5 Technical Questions ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/General_course_prep/technial-questions.html
+=== Objective ===
+Understand how to ask a proper technical question such that it is clearly understood.
+=== Process ===
+Simply read the following three documents on how to ask questions properly:
+*[https://www.r-project.org/posting-guide.html R Help Mailing list posting guide]
+*[https://stackoverflow.com/help/minimal-reproducible-example How to create a Minimal, Complete, and Verifiable example]
+*[http://www.catb.org/~esr/faqs/smart-questions.html How to Ask Questions the Smart Way for the technical minded]
+=== Results ===
+<u>Task 1</u>: I have read through the above articles.
+=== Conclusion ===
+It is clear that a reproducible example is an essential part of a technical question. Without this, it's pretty hard to articulate your particular problem.
+
 == 1.4 Netiquette ==
 * Date started: 02/17/2021
 * Date completed: 02/17/2021
