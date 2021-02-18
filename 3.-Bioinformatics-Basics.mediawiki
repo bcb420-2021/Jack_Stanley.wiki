@@ -11,7 +11,15 @@ Will learn how to download and annotate GEO data, and how to perform expression 
 === Process ===
 Load the ABC-units project in RStudio, then type <code>init()</code> into the console. Open the <code>RPR-GEO2R.R</code> and work through the contents.
 === Results ===
-<u>Task 1</u>:
+<u>Task 1</u>: For our <code>GSE3635</code> data, the values in each column correspond to a specific sample, whereas the rows are individual genes of that sample (typically time).
+
+<u>Task 2</u>: For the boxplot, all samples presented seem to have roughly the same mean and range. This makes sense since there are so many measurements, and the vast majority of genes studied will have "normal" expression levels. We want to study the outliers, of course.
+
+<u>Task 3</u>: From the histogram, there doesn't seem to be any systematic difference between expression levels over time as a whole; we'd definitely need to study individual outlier genes to get any meaningful results.
+
+<u>Task 4</u>: Based on naming conventions, it does seem that all the rows are genes and that the identifiers are unique.
+
+<u>Task 5</u>:
 === Conclusion ===
 
 == 3.10 Multiple Testing and Significance ==
