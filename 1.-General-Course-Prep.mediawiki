@@ -3,6 +3,34 @@
 <i>Note: most of the contents of this module are quite similar to BCH441, so I will go through it rather quickly.</i>
 __TOC__
 
+== 1.4 Netiquette ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/General_course_prep/netiquette-network-etiquette.html
+=== Objective ===
+Understand the basic rules of courtesy when conversing over the internet.
+=== Process ===
+Read through the extensive reference notes. 
+=== Results ===
+No real results to report here; I have read through the notes.
+=== Conclusion ===
+Don't be a troll! Be respectful!
+
+== 1.3 Data Backup ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://bcb420-2021.github.io/General_course_prep/backup.html
+=== Objective ===
+Introduce solutions for backing up data and introduce best practices for backups.
+=== Process ===
+Read the following results on [https://www.google.ca/search?q=backup+options&num=20&tbs=qdr:y this Google search] regarding data backup methods. Implement some sort of backup solution on your machine. Do a test backup now.
+=== Results ===
+<u>Task 1</u>: I have backed up my computer :)
+
+<u>Task 2</u>: I am going to continue using OneDrive for my backup solution, as we get a pretty good amount of storage with our U of T accounts, and it integrates well with windows.
+=== Conclusion ===
+Data backups are obviously essential, and I have OneDrive for all my coursework and other projects.
+
 == 1.2 Plagiarism and Academic Integrity ==
 * Date started: 01/14/2021
 * Date completed: 01/14/2021
