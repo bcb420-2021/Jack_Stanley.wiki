@@ -2,9 +2,19 @@
 
 __TOC__
 
+== 4.2 Clean Data and Map to HUGO symbols ==
+* Date started: 02/19/2021
+* Date completed: 02/19/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#clean-the-data-and-map-to-hugo-symbols
+=== Objective ===
+Create an R Notebook; download the data, assess, map to HUGO gene symbols, and clean up any outliers or issues.
+=== Process ===
+=== Results ===
+=== Conclusion === 
+
 == 4.1 Selecting an Expression Data Set ==
-* Date started: 02/17/2021
-* Date completed: 02/17/2021
+* Date started: 02/18/2021
+* Date completed: 02/19/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#select-an-expression-data-set
 === Objective ===
 At this stage, I will be looking through the GEO database for an interesting and useable dataset of human gene expression data. It will be collected either from a microarray or RNAseq experiment. I will then analyze this data further.
