@@ -2,4 +2,12 @@
 
 __TOC__
 
-=== 4.1
+== 4.1 Selecting an Expression Data Set ==
+* Date started: 02/17/2021
+* Date completed: 02/17/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#select-an-expression-data-set
+=== Objective ===
+At this stage, I will be looking through the GEO database for an interesting and useable dataset of human gene expression data. It will be collected either from a microarray or RNAseq experiment. I will then analyze this data further.
+=== Process ===
+=== Results ===
+=== Conclusion ===
