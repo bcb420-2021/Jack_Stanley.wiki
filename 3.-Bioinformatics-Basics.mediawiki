@@ -19,8 +19,41 @@ Load the ABC-units project in RStudio, then type <code>init()</code> into the co
 
 <u>Task 4</u>: Based on naming conventions, it does seem that all the rows are genes and that the identifiers are unique.
 
-<u>Task 5</u>:
+<u>Task 5</u>: I've parsed the SGD_feature data into an R dataframe (code given below). Overall there were a little over 1000 differences between the expression data and SGD_feature set. But, this is probably overestimated due to the expression data having slightly variable names.
+<pre>
+SGD_features <- read.table("./data/SGD_features.tab", sep="\t", fill=TRUE)
+SGD_features <- SGD_features[, -c(6:15)]
+colnames(SGD_features) <- c("SGDID",
+                            "type",
+                            "qual",
+                            "sysName",
+                            "name",
+                            "description")
+
+SGD_features <- SGD_features[!(is.na(SGD_features$sysName) | SGD_features$sysName==""), ]
+row.names(SGD_features) <- SGD_features$sysName
+setdiff(row.names(SGD_features), row.names(ex))
+</pre>
+
+<u>Task 6</u>: After plotting the expression profiles of a few of the given genes, we can see that genes involved in specific stages of the cell cycle are expressed and under-expressed at specific times, whereas general housekeeping genes have fairly constant expression.
+<pre>
+gName <- "SWI6"
+(iFeature <- which(SGD_features$name == gName))
+(iExprs   <- which(featureNames(GSE3635) == SGD_features$sysName[iFeature]))
+plot(seq(0, 120, by = 10),
+     Biobase::exprs(GSE3635)[iExprs, ],
+     main = paste("Expression profile for", gName),
+     xlab = "time (min)",
+     ylab = "expression",
+     type = "b",
+     col= "maroon")
+abline(h =  0, col = "#00000055")
+abline(v = 60, col = "#00000055")
+</pre>
+
+<u>Task 7</u>: After printing the top 10 differentially expressed genes, it seems that many of them are involved in the cell cycle, which makes sense since these genes would only be regulated at carefully controlled and specific times.
 === Conclusion ===
+This was a very comprehensive overview of using R to study gene expression; most of it involves keeping track of different dataframes and keeping identifiers and naming consistent between them.
 
 == 3.10 Multiple Testing and Significance ==
 * Date started: 02/17/2021
