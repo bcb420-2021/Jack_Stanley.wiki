@@ -4,7 +4,7 @@ __TOC__
 
 == 3.11 GEO2R ==
 * Date started: 02/17/2021
-* Date completed: 02/17/2021
+* Date completed: 02/18/2021
 * Reference: https://bcb420-2021.github.io/Bioinfo_Basics/geo2r.html
 === Objective ===
 Will learn how to download and annotate GEO data, and how to perform expression analysis in R.
