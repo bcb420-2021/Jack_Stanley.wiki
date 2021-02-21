@@ -4,11 +4,12 @@ __TOC__
 
 == 4.2 Clean Data and Map to HUGO symbols ==
 * Date started: 02/19/2021
-* Date completed: 02/19/2021
+* Date completed: 02/21/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#clean-the-data-and-map-to-hugo-symbols
 === Objective ===
 Create an R Notebook; download the data, assess, map to HUGO gene symbols, and clean up any outliers or issues.
 === Process ===
+Download the GEO supplementary file using the command <code>GEOquery::getGEOSuppFiles("GSE70072")</code>.
 === Results ===
 === Conclusion === 
 
