@@ -2,6 +2,12 @@
 
 __TOC__
 
+== 4.3 HUGO Mapping and Normalization ==
+* Date started: 02/21/2021
+* Date completed: 02/22/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#apply-normalization
+=== Objective ===
+
 == 4.2 Loading and Cleaning Data ==
 * Date started: 02/19/2021
 * Date completed: 02/21/2021
@@ -9,10 +15,11 @@ __TOC__
 === Objective ===
 Create an R Notebook; download the data, assess, and clean up any outliers or issues.
 === Process ===
-Download the GEO supplementary file using the command <code>GEOquery::getGEOSuppFiles("GSE70072")</code>. With the data loaded, get some general overview statistics; use the <code>dim()</code> to investigate the number of genes, use <code>summary()</code> to look at quartiles, means, max and min, and then use <code>boxplot()</code> to look at 
+Download the GEO supplementary file using the command <code>GEOquery::getGEOSuppFiles("GSE70072")</code>. With the data loaded, get some general overview statistics; use the <code>dim()</code> to investigate the number of genes, use <code>summary()</code> to look at quartiles, means, max and min, and then use <code>boxplot()</code> to look at outliers and distribution of the expression data between samples. Finally, remove any low expression genes from the data, as these will not be relevant in our future analyses.
 === Results ===
-The data definitely contained a lot of duplicates (originally had 56870 genes), and had a lot of very low expression genes. The boxplots were not very informative as the median was quite low compared to the high expression values. After cleaning up the low expression genes, the summary statistics looked quite a bit better, but I definitely still need to normalize this data. 
-=== Conclusion === 
+The data definitely contained a lot of duplicates (originally had 56870 genes), and had a lot of very low expression genes. The boxplots were not very informative as the median was quite low compared to the high expression values. After cleaning up the low expression genes (I converted the expression counts to counts per million using <code>edgeR::cpm()</code> and discarded any that had less than n=5 counts), the summary statistics looked quite a bit better, but I definitely still need to normalize this data. 
+=== Conclusion ===
+So with the data loaded, mapped, and superficially cleaned, I can now start to normalize the data to make it a bit more comparable between samples and replicates.
 
 == 4.1 Selecting an Expression Data Set ==
 * Date started: 02/18/2021
