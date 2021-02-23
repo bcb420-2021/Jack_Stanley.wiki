@@ -8,4 +8,4 @@ Hello everybody, welcome to my Wiki for BCB420.
 
 **Important Links**
 * [&#x1F4D7; My Journal](https://github.com/bcb420-2021/Jack_Stanley/wiki/Journal)
-* [Assignment #1](https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#apply-normalization)
+* [Assignment #1](https://github.com/bcb420-2021/Jack_Stanley/raw/main/A1_JS.html)
