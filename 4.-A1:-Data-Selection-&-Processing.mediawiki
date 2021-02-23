@@ -13,6 +13,11 @@ Simply provide a brief overview of steps and a rationale for any decisions made.
 === Results ===
 Overall, I stated that the data was pretty high quality to begin with, so I didn't need to make too many alterations; I did note that I decided to leave splice variants in the data set. They are a fairly small percentage and I am a bit curious to see if anything will happen with those.
 
+And thankfully my notebook does indeed compile after running the follow code in Windows Powershell:
+<pre>
+docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/ABC-Units/myScripts/A1_JS.Rmd',output_file='/home/rstudio/projects/A1_JS.html')"
+</pre>
+
 Finalized notebook link:
 === Conclusion ===
 This data set should be ready for further analysis; it has very good coverage, and the variance between samples is quite minimal.
