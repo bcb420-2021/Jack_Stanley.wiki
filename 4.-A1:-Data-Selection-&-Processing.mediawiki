@@ -7,7 +7,7 @@ __TOC__
 * Date completed: 02/22/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#apply-normalization
 === Objective ===
-Map given gene names to HUGO format to make further searching more streamlined; normalize the expression data in order to create a more easily comparable data set.
+Map given gene names to HUGO format to make further searching more streamlined; normalize the expression data in order to create a more easily comparable data set and to limit unwanted variation between measurements.
 === Process ===
 === Results ===
 === Conclusion ===
