@@ -9,7 +9,7 @@ __TOC__
 === Objective ===
 Summarize the findings from the preliminary data analysis, and comment on particular decisions made.
 === Process ===
-Simply provide a brief overview of steps and a rationale for any unconventional decisions made
+Simply provide a brief overview of steps and a rationale for any decisions made. Comment on coverage, dealing with gene IDs, and handling of outliers.
 === Results ===
 Overall, I stated that the data was pretty high quality to begin with, so I didn't need to make too many alterations; I did note that I decided to leave splice variants in the data set. They are a fairly small percentage and I am a bit curious to see if anything will happen with those.
 
