@@ -63,8 +63,8 @@ For my dataset, I chose to look at gene expression levels of human astrocytes up
 *Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq). [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
 This dataset was collected using RNA-Seq, and contains 20 different samples along with various controls and gradations of treatment.
 
-<b>Edit on Feb 23</b>
 
+<b>Edit on Feb 23</b><br>
 I originally used the following R script and SQL query at the beginning of February to try and find relevant data sets related to diabetes, but I wasn't able to find anything that was appealing or simple enough for this analysis. So instead I came back later and used the GEO database search directly on the website, and found the above data set, which was posted incredibly recently on February 17. Here's the code I used originally which didn't return any datasets of interest at the time:
 <pre>
 # Check if required packages installed
