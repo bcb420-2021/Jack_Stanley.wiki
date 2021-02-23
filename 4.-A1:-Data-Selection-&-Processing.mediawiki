@@ -2,6 +2,12 @@
 
 __TOC__
 
+== 4.4 Final Thoughts and Interpretation ==
+* Date started: 02/23/2021
+* Date completed: 02/23/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%231#interpret-and-document
+=== Objective ===
+
 == 4.3 HUGO Mapping and Normalization ==
 * Date started: 02/21/2021
 * Date completed: 02/22/2021
@@ -13,7 +19,7 @@ Use the <code>biomaRt</code> package to download homo sapiens gene names and com
 === Results ===
 I realized that the gene IDs for my dataset are actually in the HUGO format already, so I did not have to replace them. Still, I matched up my IDs to see which ones are not in the HUGO database, and only 14% were not a match. I also noticed that Ribosomal Proteins make up about 8% of my genes, and these are not included in HUGO, so really only about 6% of my genes were unmatched, which is pretty good. I decided to leave these in because they are most likely either older HUGO IDs, or perhaps a few different splice variants.
 
-After normalizing my data,
+After normalizing my data, not much changed compared to the pre-normalized density distribution or box plot. But, there was a very slight improvement in lining up the medians on my boxplot, and the density distributions did have slightly reduced variance on the tails. Finally, the MDS plot showed that there was actually overall very little variance between each sample, and what little variance there was seemed to be as a result of different treatments, not different replicates. I then saved my normalized counts as a CSV file. 
 === Conclusion ===
 It is both good and bad that I already had HUGO gene names; good because I didn't have to alter my dataframe, but also annoying because some of the IDs used in my dataset seem to be slightly older versions of HUGO gene names, and there is no way of using biomaRt to search these. The normalization went smoothly, and it only altered the data a very small amount, indicating that unwanted variation in my samples is quite low. 
 
