@@ -62,5 +62,39 @@ Go the [https://www.ncbi.nlm.nih.gov/geo/ NCBI GEO database homepage] and search
 For my dataset, I chose to look at gene expression levels of human astrocytes upon exposure to recurrent levels of low glucose. This sort of treatment is attempting to model the changes in the brain as a result hypoglycemia (common side effect of insulin therapy for people with diabetes). Diabetes is a common disease, so I thought it would be interesting to learn more about it. Here's the full dataset on the GEO database:  
 *Analysis of the transcriptome and DNA methylome in response to acute and recurrent low glucose in human primary astrocytes (RNA-Seq). [https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE166847 GSE166847]
 This dataset was collected using RNA-Seq, and contains 20 different samples along with various controls and gradations of treatment.
+
+<b>Edit on Feb 23</b>
+I originally used the following R script and SQL query at the beginning of February to try and find relevant data sets related to diabetes, but I wasn't able to find anything that was appealing or simple enough for this analysis. So instead I came back later and used the GEO database search directly on the website, and found the above data set, which was posted incredibly recently on February 17. Here's the code I used originally which didn't return any datasets of interest at the time:
+<pre>
+# Check if required packages installed
+if (!requireNamespace("BiocManager", quietly = TRUE))
+  install.packages("BiocManager")
+if (!requireNamespace("GEOmetadb", quietly = TRUE))
+  BiocManager::install("GEOmetadb")
+
+# Get GEO SQLite file if not already downloaded
+if(!file.exists('GEOmetadb.sqlite')) getSQLiteFile()
+
+# Connect to SQLite database
+con <- dbConnect(SQLite(),'GEOmetadb.sqlite')
+
+# Build our SQL query
+sql <- paste("SELECT DISTINCT gse.title,gse.gse, gpl.title,",
+             " gse.submission_date,",
+             " gse.supplementary_file",
+             "FROM",
+             " gse JOIN gse_gpl ON gse_gpl.gse=gse.gse",
+             " JOIN gpl ON gse_gpl.gpl=gpl.gpl",
+             "WHERE",
+             " gse.submission_date > '2015-01-01' AND",
+             " gse.title LIKE '%diabetes%' AND",
+             " gpl.organism LIKE '%Homo sapiens%' AND",
+             " gpl.technology LIKE '%high-throughput sequencing%' ",
+             " ORDER BY gse.submission_date DESC",sep=" ")
+
+# Run our query in the database, and get the results back
+DBI::dbGetQuery(con, sql)
+</pre>
+I then manually checked each hit to see if there was a raw counts file included; most of them had one, but the data set either wasn't interesting to me or it was too convoluted. Luckily I found the GSE166847 data set and I ended up using that.
 === Conclusion ===
 I think this dataset should be quite interesting to study; it seems quite complete with all the necessary controls, and looking at astrocyte response to a common side effect of insulin treatment should be enlightening. 
