@@ -18,7 +18,7 @@ And thankfully my notebook does indeed compile after running the follow code in 
 docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A1_JS.Rmd',output_file='/home/rstudio/projects/A1_JS.html')"
 </pre>
 
-Finalized notebook link:
+Finalized notebook link (right click, "save as" to download): https://github.com/bcb420-2021/Jack_Stanley/raw/main/A1_JS.html
 === Conclusion ===
 This data set should be ready for further analysis; it has very good coverage, and the variance between samples is quite minimal.
 
