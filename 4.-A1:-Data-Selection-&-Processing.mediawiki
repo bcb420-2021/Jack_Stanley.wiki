@@ -9,8 +9,13 @@ __TOC__
 === Objective ===
 Map given gene names to HUGO format to make further searching more streamlined; normalize the expression data in order to create a more easily comparable data set and to limit unwanted variation between measurements.
 === Process ===
+Use the <code>biomaRt</code> package to download homo sapiens gene names and compare those from your gene IDs to those in the HUGO gene database. This will reveal the proportion of genes that are properly ID'd in the HUGO format, and will tell you which ones are not labelled in the same format. If necessary, replace the current gene names with the HUGO gene identifiers. Next, attempt to normalize the data. Use the <code>edgeR</code> functions <code>DGEList()</code> and <code>calcNormFactors()</code> in succession to normalize the filtered data. After that, compare the pre and post normalization density graphs to see the effects. Also make and compare box plots (the medians should become more in line after normalization). Finally, create an MDS plot to see how the distance between each sample.     
 === Results ===
+I realized that the gene IDs for my dataset are actually in the HUGO format already, so I did not have to replace them. Still, I matched up my IDs to see which ones are not in the HUGO database, and only 14% were not a match. I also noticed that Ribosomal Proteins make up about 8% of my genes, and these are not included in HUGO, so really only about 6% of my genes were unmatched, which is pretty good. I decided to leave these in because they are most likely either older HUGO IDs, or perhaps a few different splice variants.
+
+After normalizing my data,
 === Conclusion ===
+It is both good and bad that I already had HUGO gene names; good because I didn't have to alter my dataframe, but also annoying because some of the IDs used in my dataset seem to be slightly older versions of HUGO gene names, and there is no way of using biomaRt to search these. The normalization went smoothly, and it only altered the data a very small amount, indicating that unwanted variation in my samples is quite low. 
 
 == 4.2 Loading and Cleaning Data ==
 * Date started: 02/19/2021
