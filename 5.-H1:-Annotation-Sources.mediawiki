@@ -1,3 +1,5 @@
+[[Journal| ← Journal]]
+
 == 5.1 Annotation Sources ==
 * Date started: 03/10/2021
 * Date completed: 03/10/2021
