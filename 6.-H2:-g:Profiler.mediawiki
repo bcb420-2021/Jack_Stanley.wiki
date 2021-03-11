@@ -9,4 +9,10 @@ Work with g:Profiler to learn about functional profiling of genes, and apply thi
 === Process ===
 Head to the [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] site. Next, download the linked [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt genelist.txt] file and run this as a query on g:Profiler (specifically, on the g:GOSt tab). Under the "Advanced options" heading, select "Benjamini-Hochberg FDR" for the significance threshold setting. As well, under the "Data sources" makes sure the "Reactome", "GO biological process", and "Wiki pathways" boxes are selected. Finally, click "Run query" and analyze the results.
 === Results ===
+So, I ran the above query, and these are some of my results:
+
+# What is the top term returned in each data source?
+*test
+# How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
+
 === Conclusion ===
