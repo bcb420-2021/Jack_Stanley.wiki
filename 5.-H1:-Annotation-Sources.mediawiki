@@ -5,6 +5,8 @@
 * Date completed: 03/10/2021
 * Reference: https://github.com/bcb420-2021/Student_Wiki/wiki#homework-assignment---due-march-2-2021
 === Objective ===
+Find an annotation dataset (referring to human genes) that adds some sort of functional or descriptive information to existing gene entries.
 === Process ===
+Simply search the web for various annotation databases (e.g. STRING, GO, etc). Record this in the [https://github.com/bcb420-2021/Student_Wiki/ Student Wiki] and provide detail about this database and what it does in the Results section below.
 === Results ===
 === Conclusion ===
