@@ -12,14 +12,28 @@ Head to the [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] site. Next, downlo
 So, I ran the above query, and these are some of my results:
 
 # What is the top term returned in each data source?
-## 
+## For GO: "Immune Response" was the main one, with lots of mention to cytokines and other immune processes.
+## For Reactome: "Immune System" was the main phrase, with reference to cytokines and adaptive immunity in many other terms.
+## For Wiki pathways: "Allograft Rejection" was really the only top term here.
 # How many genes are in each of the above genesets returned? (hint, in the Detailed results tab of g:profiler results if you click on the arrows next to the stats heading you will be able to see the number of genes in a term, number of genes in your query and number of genes in your query that are also in your term)
-##
+## For GO "Immune Response" the total number of genes is 2326; the second highest scoring term "Immune System Process" has 3322 genes in total.
+## For Reactome "Immune System" the number of genes in our query is 2116.
+## For Wiki pathways "Allograft Rejection" the number of genes in our query is 89.
 # How many genes from our query are found in the above genesets?
-##
+## For GO "Immune Response" the number of genes in our query is 283; interestingly the second highest scoring term "Immune System Process" has 311 genes from our query.
+## For Reactome "Immune System" the number of genes in our query is 222.
+## For Wiki pathways "Allograft Rejection" the number of genes in our query is 33.
 # Change g:profiler settings so that you limit the size of the returned genesets. Make sure the returned genesets are between 5 and 200 genes in size. Did that change the results?
-##
+## Yep. The results did change, and are much more specific. Here are the new top terms for each annotation result:
+### GO: "cellular response to interferon-gamma"
+### Reactome: "Immunoregulatory interactions between a Lymphoid and a non-Lymphoid cell"
+### Wiki pathways: "Allograft Rejection" (same result as before)
 # Which of the 4 ovarian cancer expression subtypes do you think this list represents?
-## Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
-
+## This list almost certainly represents the "immunoreactive" subtype, as these annotations are heavily involved in the immune system and immune processes.
+### Reference: https://doi.org/10.3390/diagnostics7010012
+# Bonus: The top gene returned for this comparison is TFEC (ensembl gene id:ENSG00000105967). Is it found annotated in any of the pathways returned by g:profiler for our query? What terms is it associated with in g:profiler?
+## With the smaller size of our query, TFEC is not found. But it is associated with the following GO terms in g:Profiler: Response to Stimulus, Response to Stress, & Cellular Response to Stimulus.
 === Conclusion ===
+This was a very useful overview of the usefulness of g:Profiler for functional annotations and associations. It can certainly be used as a preliminary diagnostic for certain diseases such as cancer, or perhaps other genetic issues.
+
+<i>Note: I wasn't aware that this had a hard deadline, my apologies for the slight lateness. My next homework assignment will be completed by the due date.</i>
