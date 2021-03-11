@@ -1,4 +1,4 @@
-== 5.1 Interpretation and Final Thoughts ==
+== 5.1 Annotation Sources ==
 * Date started: 03/10/2021
 * Date completed: 03/10/2021
 * Reference: https://github.com/bcb420-2021/Student_Wiki/wiki#homework-assignment---due-march-2-2021
