@@ -5,3 +5,8 @@
 * Date completed: 03/11/2021
 * Reference: https://github.com/bcb420-2021/Student_Wiki/wiki#homework-assignment---due-march-9-2021
 === Objective ===
+Work with g:Profiler to learn about functional profiling of genes, and apply this to locating specific expression subtypes found in cancers.
+=== Process ===
+Head to the [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] site. Next, download the linked [https://github.com/bcb420-2020/Student_Wiki/blob/master/genelist.txt genelist.txt] file and run this as a query on g:Profiler (specifically, on the g:GOSt tab). Under the "Advanced options" heading, select "Benjamini-Hochberg FDR" for the significance threshold setting. As well, under the "Data sources" makes sure the "Reactome", "GO biological process", and "Wiki pathways" boxes are selected. Finally, click "Run query" and analyze the results.
+=== Results ===
+=== Conclusion ===
