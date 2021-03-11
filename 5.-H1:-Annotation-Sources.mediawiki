@@ -9,4 +9,14 @@ Find an annotation dataset (referring to human genes) that adds some sort of fun
 === Process ===
 Simply search the web for various annotation databases (e.g. STRING, GO, etc). Record this in the [https://github.com/bcb420-2021/Student_Wiki/ Student Wiki] and provide detail about this database and what it does in the Results section below.
 === Results ===
+I've chosen to look at and analyze VariED (http://varied.cgm.ntu.edu.tw/). Here's some more specific information about VariED:
+*This is a database of gene expression profiles and DNA variants for genetic diseases. Essentially, you can search for specific allelic variants found in many genetic diseases, and you can also look at a variety of gene expression profiles (all annotated to specific or predicted genetic diseases). You can also look at functional prediction scores and pathogenicity of variants. The main selling point of VariED is that compiles annotations from a variety of different variants as well as its own annotations such as allele frequency and functional annotation.
+*This database was released in July 2019, at the above link. So, it's a fairly new compilation and set up.
+*This database is updated based on available human genomes; for example, the current version is based on GRCh37/hg19, but does have plans to support GRCh38 in the next release.
+*The database can be found at http://varied.cgm.ntu.edu.tw/, which is the web-based query site. And here is the original paper that details the methodology of the database: https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6637258/. I don't believe there is a readily available R integration or anything like that, but that functionality may be coming in later releases.
+*The data can simply be downloaded as a standard CSV, with the gene name and ID as well as its various annotations in each column.
+*This database uses ENSEMBL and NCBI identifiers for all its genes, which makes it fairly easy to search and locate specific genes.
 === Conclusion ===
+Overall, VariED's main value proposition is that it integrates several different annotations. Importantly, it has allelic frequencies, functional descriptions, and predicted pathogenicity and functional effects of variants.
+
+<i>Note: I was not aware this had a hard due date of March 2nd, my apologies. I thought it simply had to be completed prior to Assignment #2.</i>
