@@ -7,7 +7,7 @@ __TOC__
 * Date completed: 03/11/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#differential-gene-expression
 === Objective ===
-Using the generated (cleaned and normalized) dataset from Assignment #1, conduct differential expression analysis in order to determine which genes are highly (or not) expressed for each particular treatment (compared to the control for reference, of course).
+Using the generated (cleaned and normalized) dataset from [https://github.com/bcb420-2021/Jack_Stanley/wiki/4.-A1:-Data-Selection-&-Processing Assignment #1], conduct differential expression analysis in order to determine which genes are highly (or not) expressed for each particular treatment (compared to the control for reference, of course).
 === Process ===
 === Results ===
 === Conclusion ===
