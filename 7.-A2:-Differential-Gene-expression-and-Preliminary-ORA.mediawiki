@@ -2,12 +2,25 @@
 
 __TOC__
 
-== 7.1 Differential Gene Expression ==
-* Date started: 03/11/2021
-* Date completed: 03/11/2021
+== 7.2 Differential Gene Expression ==
+* Date started: 03/12/2021
+* Date completed: 03/12/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#differential-gene-expression
 === Objective ===
 Using the generated (cleaned and normalized) dataset from [https://github.com/bcb420-2021/Jack_Stanley/wiki/4.-A1:-Data-Selection-&-Processing Assignment #1], conduct differential expression analysis in order to determine which genes are highly (or not) expressed for each particular treatment (compared to the control for reference, of course).
 === Process ===
 === Results ===
 === Conclusion ===
+
+== 7.1 Introduction ==
+* Date started: 03/11/2021
+* Date completed: 03/11/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#overview
+=== Objective ===
+This assignment is meant to be read as a standalone piece, so include a brief intro detailing the procedure taken in the previous assignment.
+=== Process ===
+Describe the cleaning and normalization process, as well as a brief overview of the dataset to give some context. Include some basic stats to start with as well, and make sure to include an MDS plot for justification of certain differential gene expression parameters.
+=== Results ===
+I have finished my intro and included a few summary statistics (boxplot, MDS plot, etc).
+=== Conclusion ===
+With the intro out of the way, we can get started at calculating and analyzing differential gene expression for our dataset.
