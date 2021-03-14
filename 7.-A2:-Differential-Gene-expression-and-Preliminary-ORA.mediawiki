@@ -9,7 +9,9 @@ __TOC__
 === Objective ===
 Using the generated (cleaned and normalized) dataset from [https://github.com/bcb420-2021/Jack_Stanley/wiki/4.-A1:-Data-Selection-&-Processing Assignment #1], conduct differential expression analysis in order to determine which genes are highly (or not) expressed for each particular treatment (compared to the control for reference, of course).
 === Process ===
+Begin by calculating p-values for every gene in the data set,
 === Results ===
+I utilized a t-test for assigning p-values; I compared all treatments to the control replicates. My threshold 
 === Conclusion ===
 
 == 7.1 Introduction ==
