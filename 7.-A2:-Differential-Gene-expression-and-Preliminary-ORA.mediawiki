@@ -2,16 +2,21 @@
 
 __TOC__
 
+== 7.3 Threshold Over-Representation Analysis ==
+* Date started: 03/14/2021
+* Date completed: 03/15/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#thresholded-over-representation-analysis
+=== Objective ===
+
 == 7.2 Differential Gene Expression ==
 * Date started: 03/12/2021
-* Date completed: 03/12/2021
+* Date completed: 03/14/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#differential-gene-expression
 === Objective ===
 Using the generated (cleaned and normalized) dataset from [https://github.com/bcb420-2021/Jack_Stanley/wiki/4.-A1:-Data-Selection-&-Processing Assignment #1], conduct differential expression analysis in order to determine which genes are highly (or not) expressed for each particular treatment (compared to the control for reference, of course).
 === Process ===
-Begin by calculating p-values for every gene in the data set,
+Begin by calculating p-values for every gene in the data set, and reporting those that pass the significance threshold (to be determined later). Next, correct for multiple hypothesis testing, and choose a method that is suitable for this particular data set (to be determined later). Create a volcano plot to demonstrate the highly expressed genes, and point out any interesting genes that are overexpressed. Finally, use a heatmap to visualize the top hits; look to see if certain conditions/treatments cluster together, or if certain genes cluster together.
 === Results ===
-I utilized a t-test for assigning p-values; I compared all treatments to the control replicates. My threshold 
 === Conclusion ===
 
 == 7.1 Introduction ==
