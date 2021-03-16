@@ -7,12 +7,32 @@ __TOC__
 * Date completed: 03/16/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#interpretation
 === Objective ===
+Attempt to rationalize the findings from the previous analyses. Make reference to established literature.
+=== Process ===
+Simply draw conclusions based on the differential gene expression analysis and the threshold over-representation analysis. Make sure to reference the [https://biorxiv.org/content/10.1101/2020.07.07.191262v1.full original paper] frequently and draw on any other outside sources to support the conclusions drawn. Propose some sort of preliminary mechanism for the findings.
+=== Results ===
+=== Conclusion ===
 
 == 7.3 Threshold Over-Representation Analysis ==
 * Date started: 03/14/2021
 * Date completed: 03/15/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#thresholded-over-representation-analysis
 === Objective ===
+Determine which sets of genes are likely to be over-represented in the top hits, thereby inferring a potential mechanism or response to each particular treatment.
+=== Process ===
+Save all top hits (p-value less than 0.05) to text files that simply include gene names of significant differentially expressed genes. Create a text file for upregulated genes, downregulated genes, and all genes. The upregulated genes will have a positive log fold change, whereas the downregulated genes will have a negative log fold change. Next, run all of these text files separately through [https://biit.cs.ut.ee/gprofiler/gost g:Profiler] to look for specific genesets that are over-represented in our top hits. Use the GO biological process annotation source, and select 0.05 Benjamini-Hochberg for the threshold.
+
+Finally, combine all of these outputs into a figure and analyze the important and high probability genesets that came out of our top hits.
+=== Results ===
+After running everything through g:Profiler, it seems clear that there are often large differences between upregulation and downregulation based on the type of treatment.
+
+For low glucose, there were way more geneset hits for the significant downregulated genes, and very few for the upregulated genes. The combined list appeared to have slightly lower adjusted p-values than the downregulated list alone. The major downregulated gene groups corresponded mostly to endoplasmic reticulum protein targeting and translation. The upregulated genes seemed to mostly correspond to apoptosis and stress responses.
+
+For recurrent low glucose, we saw a very similar story, with more downregulation of endoplasmic reticulum targeting and downregulation of translation processes. We also saw additionally the downregulation of cell cycle factors. Interestingly, we saw no significant groups of genes for the upregulated gene list. 
+
+And for antecedent low glucose, we saw a reverse of the above two treatments, with upregulation of endoplasmic reticulum targeting factors and genesets involved in translation. 
+=== Conclusion ===
+These were pretty interesting results, that seem to support the findings in the original paper, but I will go into more detail in the "Interpretation" section.
 
 == 7.2 Differential Gene Expression ==
 * Date started: 03/12/2021
