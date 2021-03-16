@@ -2,7 +2,7 @@
 
 __TOC__
 
-== 7.3 Interpretation ==
+== 7.4 Interpretation ==
 * Date started: 03/15/2021
 * Date completed: 03/16/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#interpretation
