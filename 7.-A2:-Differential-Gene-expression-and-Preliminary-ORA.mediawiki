@@ -23,7 +23,7 @@ Using the generated (cleaned and normalized) dataset from [https://github.com/bc
 === Process ===
 Begin by calculating p-values for every gene in the data set, and reporting those that pass the significance threshold (to be determined later). Next, correct for multiple hypothesis testing, and choose a method that is suitable for this particular data set (to be determined later). Create a volcano plot to demonstrate the highly expressed genes, and point out any interesting genes that are overexpressed. Finally, use a heatmap to visualize the top hits; look to see if certain conditions/treatments cluster together.
 
-Make sure to reference the [biorxiv.org/content/10.1101/2020.07.07.191262v1.full original paper] when carrying out the analysis and explanation of the graphs; the findings may not always match up, but the general trend should be very similar.
+Make sure to reference the [https://biorxiv.org/content/10.1101/2020.07.07.191262v1.full original paper] when carrying out the analysis and explanation of the graphs; the findings may not always match up, but the general trend should be very similar.
 === Results ===
 In order to calculate the p-values for each gene, I used the <code>exactTest</code> function from the <code>edgeR</code> package. I chose this method since I really only have one explanatory variable, and I decided that it was best to compute p-values for all treatments separately; this way, I could see if each gene was up-regulated or down-regulated based on each specific treatment, instead of melding them all together. This will be more work but I introduced some <code>for</code> loops to keep everything a bit more manageable. I ended up getting quite a few hit, mostly in the low glucose (HYPO) treatment.
 
