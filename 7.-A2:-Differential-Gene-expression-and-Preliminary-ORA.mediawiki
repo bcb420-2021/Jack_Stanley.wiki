@@ -11,7 +11,22 @@ Attempt to rationalize the findings from the previous analyses. Make reference t
 === Process ===
 Simply draw conclusions based on the differential gene expression analysis and the threshold over-representation analysis. Make sure to reference the [https://biorxiv.org/content/10.1101/2020.07.07.191262v1.full original paper] frequently and draw on any other outside sources to support the conclusions drawn. Propose some sort of preliminary mechanism for the findings.
 === Results ===
+It certainly seemed that recurrent and acute low glucose treatments clustered together on the heatmap, likely because they both had a bout of low glucose on the day of sample collection, which was most likely the defining feature of those treatments.
+
+The over-representation analysis revealed that there was significant downregulation of ER associated genes and translation associated genes when looking at the recurrent and acute low glucose results. In the low glucose results, we also saw some URP genes being upregulated as well as other stress response genes being upregulated. Antecedent low glucose saw the reverse of this, with ER and translation genes being upregulated.
+
+A possible mechanism is that low glucose forces the cell to slow down ER translocation and protein synthesis, and trigger stress responses. The cell is probably in a constant state of stress during recurrent low glucose bouts, so these genes are not significantly up-regulated each time. The antecedent treatment reveals that this process is quickly reversible, and ER and translation genes are overexpressed when normal glucose levels return.
+
+My results agreed almost exactly with the paper, but there were a few strange discrepancies with the corrected p-values. This is probably due to the fact that the authors used <code>DESeq2</code> while I used <code>edgeR</code>: https://www.biostars.org/p/168221/.
+
+My notebook can be compiled using the following code in Powershell:
+<pre>
+docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A2_jackstanley.Rmd',output_file='/home/rstudio/projects/A2_jackstanley.html')"
+</pre>
+
+Finalized notebook link (right click, "save as" to download): https://github.com/bcb420-2021/Jack_Stanley/raw/main/A2_jackstanley.html
 === Conclusion ===
+All in all, this was a pretty informative analysis of the effects of low glucose on astrocytes. It seems that the ER and translation are important aspects that the cell protects under bouts of low glucose.
 
 == 7.3 Threshold Over-Representation Analysis ==
 * Date started: 03/14/2021
