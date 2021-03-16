@@ -2,6 +2,12 @@
 
 __TOC__
 
+== 7.3 Interpretation ==
+* Date started: 03/15/2021
+* Date completed: 03/16/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%232#interpretation
+=== Objective ===
+
 == 7.3 Threshold Over-Representation Analysis ==
 * Date started: 03/14/2021
 * Date completed: 03/15/2021
