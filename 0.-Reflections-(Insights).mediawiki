@@ -2,6 +2,6 @@
 
 __TOC__
 
-=== 💡 0.2 A lack of uniformity amongst R packages ===
+=== 0.2 💡 A lack of uniformity amongst R packages ===
 
-=== 💡 0.1 A lack of detail in "methods" sections ===
+=== 0.1 💡 A lack of detail in "methods" sections ===
