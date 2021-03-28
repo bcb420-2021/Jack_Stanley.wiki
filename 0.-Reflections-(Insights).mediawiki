@@ -4,7 +4,8 @@ __TOC__
 
 === 0.2 💡 A lack of uniformity amongst R packages ===
 <b>03/28/2021</b><br>
+Very much related to my point below, these RNASeq R packages don't always agree with one another. 
 
 === 0.1 💡 A lack of detail in "methods" sections ===
 <b>03/28/2021</b><br>
-After reading through a few papers associated with RNASeq datasets on the GEO database, it is abundantly clear that the "methods" sections of many of these papers include the minimum amount of detail possible, at least in terms of the computations used to analyze the data. This bothers me a bit.
+After reading through a few papers associated with RNASeq datasets on the GEO database, it is abundantly clear that the "methods" sections of many of these papers include the minimum amount of detail possible, at least in terms of the computations used to analyze the data. This bothers me a bit. You almost never see this sort of thing detailing wet lab methods, but there is always information missing in the computational component. For example, the researchers may use <code>DSEQ2</code> to normalize their values, but that's all they say; they do not go into detail regarding specific settings they may have used, or any pre-processing that was necessary. This makes it difficult to re-create the results from the paper, and it makes it difficult to use different programs (like <code>edgeR</code>) that may have different defaults. I do wonder why researchers can't simple upload the code they used to generate their results. I think that would save a lot of headaches.
