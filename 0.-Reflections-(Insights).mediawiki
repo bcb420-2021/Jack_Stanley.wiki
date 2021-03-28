@@ -3,6 +3,7 @@
 __TOC__
 
 === 0.2 💡 A lack of uniformity amongst R packages ===
+<b>03/28/2021</b>
 
 === 0.1 💡 A lack of detail in "methods" sections ===
-**03/28/2021**
+<b>03/28/2021</b>
