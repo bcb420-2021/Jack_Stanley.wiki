@@ -1,6 +1,7 @@
 [[Home|← Wiki Home]]
 
 == Modules ==
+=== [[8.-H3:-g:Profiler|8. H3: Practice with GSEA]] ===
 === [[7.-A2:-Differential-Gene-expression-and-Preliminary-ORA|7. A2: Differential Gene expression and Preliminary ORA]] ===
 === [[6.-H2:-g:Profiler|6. H2: g:Profiler]] ===
 === [[5.-H1:-Annotation-Sources|5. H1: Annotation Sources]] ===
