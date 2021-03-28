@@ -1,1 +1,7 @@
-placeholder
+[[Journal| ← Journal]]
+
+== 8.1 GSEA Practice==
+* Date started: 03/28/2021
+* Date completed: 03/28/2021
+* Reference: https://github.com/bcb420-2021/Student_Wiki/wiki#homework-assignment---due-march-232021
+=== Objective ===
