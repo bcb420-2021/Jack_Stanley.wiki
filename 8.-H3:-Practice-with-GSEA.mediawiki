@@ -5,3 +5,7 @@
 * Date completed: 03/28/2021
 * Reference: https://github.com/bcb420-2021/Student_Wiki/wiki#homework-assignment---due-march-232021
 === Objective ===
+The main objective here is to become familiar with GSEA analysis; specifically, we will be comparing mesenchymal and immunoreactive ovarian cancer subtypes and attempting to find top genesets that may explain some of the data. The key here is that we are using *ranked* gene lists instead of just unranked lists (like in Assignment #2).
+=== Process ===
+=== Results ===
+=== Conclusion ===
