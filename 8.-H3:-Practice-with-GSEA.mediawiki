@@ -7,5 +7,6 @@
 === Objective ===
 The main objective here is to become familiar with GSEA analysis; specifically, we will be comparing mesenchymal and immunoreactive ovarian cancer subtypes and attempting to find top genesets that may explain some of the data. The key here is that we are using *ranked* gene lists instead of just unranked lists (like in Assignment #2).
 === Process ===
+First get the mesenchymal vs immuno rank file (linked [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk here). Next, visit this [http://download.baderlab.org/EM_Genesets/ geneset] from the Bader Lab and download the most current version contains GO biological process, no IEA, and no pathways.
 === Results ===
 === Conclusion ===
