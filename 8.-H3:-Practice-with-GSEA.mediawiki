@@ -28,7 +28,8 @@ This will download the appropriate geneset containing GO biological process, but
 
 Then I ran the GSEA analysis using the parameters given above (in R and using the GUI). The purpose of the maximum and minimum thresholds for the geneset is to ensure that we get specific and useable results. If we don't set a reasonable limit, then our genesets could be overly general and not give us very much information about our data. Enabling permutations enables us to have lower rates of false positives, which is always useful.
 
-<u>Mesenchymal Top Geneset</u>*Name: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+<u>Mesenchymal Top Geneset</u>
+*Name: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
 *P-value: 0
 *ES: 0.8635254
 *NES: 2.5485907
