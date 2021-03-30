@@ -7,6 +7,10 @@
 === Objective ===
 The main objective here is to become familiar with GSEA analysis; specifically, we will be comparing mesenchymal and immunoreactive ovarian cancer subtypes and attempting to find top genesets that may explain some of the data. The key here is that we are using *ranked* gene lists instead of just unranked lists (like in Assignment #2).
 === Process ===
-First get the mesenchymal vs immuno rank file (linked [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk here]). Next, visit this [http://download.baderlab.org/EM_Genesets/ geneset] from the Bader Lab and download the most current version contains GO biological process, no IEA, and no pathways.
+First get the mesenchymal vs immuno rank file (linked [https://github.com/bcb420-2020/Student_Wiki/blob/master/MesenvsImmuno_RNASeq_ranks.rnk here]). Next, visit this [http://download.baderlab.org/EM_Genesets/ geneset] from the Bader Lab and download the most current version contains GO biological process, no IEA, and no pathways. With the correct genesets downloaded, it is now possible to run our GSEA analysis; I used both a [http://www.gsea-msigdb.org/gsea/downloads.jsp GUI] and and an R interface (although both gave essentially the same results as I believe both use the exact same method). For the R interface, I followed a [https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html tutorial from the Bader Lab]. I also used a short R script to load the genesets from the Bader Lab (code given below). Regardless of the platform used, make sure to set a maximum geneset size of 200, a minimum geneset size of 15, and enable geneset permutation. Finally, run the GSEA analysis and interpret the results. Answer the given questions (see below).
 === Results ===
+In order to download the genesets from the Bader Lab, I used the following code in R:
+<pre>
+gmt_url = 
+</pre>
 === Conclusion ===
