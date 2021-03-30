@@ -2,6 +2,10 @@
 
 __TOC__
 
+=== 0.3 💡 Databases, databases, databases... ===
+<b>03/29/2021</b><br>
+From this course, BCH442, and my own research projects, it seems that there is a near endless number of biological databases for nearly any purpose under the sun. There are databases for specific species, for specific pathways, for pathways themselves, for interactions, for interactions between pathways, etc etc etc. While it's great that there is so much biological data available for free online, it can make finding exactly what you want challenging at times. I would certainly appreciate a few more consolidated databases, especially for more niche subjects. But I guess that by their very nature, niche subjects will have limited support for this kind of endeavor. Perhaps we should build a database of databases? (kidding)
+
 === 0.2 💡 A lack of uniformity amongst R packages ===
 <b>03/28/2021</b><br>
 Very much related to my point below, these RNASeq R packages don't always agree with one another. Here's another example of this: https://www.biostars.org/p/168221/. The issue with this is that it makes it difficult to compare analyses and validate results. Often I'm not sure what is responsible for the differences; is it my error, the original researchers' error, or simply a different of packages? Now, I understand that this isn't a common problem, but it does happen, which is why I would really appreciate published more detailed computational methods in their papers.
