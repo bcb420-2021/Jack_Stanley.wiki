@@ -26,5 +26,25 @@ download.file(paste(gmt_url, gmt_file, sep = ""), destfile=dest_gmt_file)
 </pre>
 This will download the appropriate geneset containing GO biological process, but not IEA.
 
+Then I ran the GSEA analysis using the parameters given above (in R and using the GUI). The purpose of the maximum and minimum thresholds for the geneset is to ensure that we get specific and useable results. If we don't set a reasonable limit, then our genesets could be overly general and not give us very much information about our data. Enabling permutations enables us to have lower rates of false positives, which is always useful.
+
+<u>Mesenchymal Top Geneset</u>
+*Name: HALLMARK_EPITHELIAL_MESENCHYMAL_TRANSITION
+*P-value: 0
+*ES: 0.8635254
+*NES: 2.5485907
+*FDR: 0
+*Num. of genes in leading edge: 145 (I'm not exactly sure what this number represents)
+*Top gene: FBN1
+
+<u>Immunoreactive Top Geneset</u>
+*Name: HALLMARK_INTERFERON_ALPHA_RESPONSE
+*P-value: 0
+*ES: -0.85694104
+*NES: -2.9611878
+*FDR: 0
+*Num. of genes in leading edge: 79 (I'm not exactly sure what this number represents)
+*Top gene: PROCR
 
 === Conclusion ===
+Overall, this was a very good overview and good practice using GSEA and ranked enrichment analysis. I think it was good to use both the GUI interface and the R interface; these techniques will certainly be useful on my 3rd and final assignment.
