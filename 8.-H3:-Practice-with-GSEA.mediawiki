@@ -37,7 +37,7 @@ Then I ran the GSEA analysis using the parameters given above (in R and using th
 *Num. of genes in leading edge: 145 (I'm not exactly sure what this number represents)
 *Top gene: FBN1
 
-<u>Immunoreactive Top Geneset</u><br>
+<u>Immunoreactive Top Geneset</u><br><br>
 *Name: HALLMARK_INTERFERON_ALPHA_RESPONSE
 *P-value: 0
 *ES: -0.85694104
