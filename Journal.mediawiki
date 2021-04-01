@@ -1,6 +1,7 @@
 [[Home|← Wiki Home]]
 
 == Modules ==
+=== [[9.A3:-Data-set-Pathway-and-Network-Analysis|9. A3: Data set Pathway and Network Analysis]]
 === [[8.-H3:-Practice-with-GSEA|8. H3: Practice with GSEA]] ===
 === [[7.-A2:-Differential-Gene-expression-and-Preliminary-ORA|7. A2: Differential Gene expression and Preliminary ORA]] ===
 === [[6.-H2:-g:Profiler|6. H2: g:Profiler]] ===
