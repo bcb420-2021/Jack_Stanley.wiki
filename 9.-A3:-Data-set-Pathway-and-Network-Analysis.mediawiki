@@ -1,1 +1,12 @@
-placeholder
+[[Journal| ← Journal]]
+
+__TOC__
+
+== 9.1 Introduction ==
+* Date started: 04/01/2021
+* Date completed: 04/01/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233
+=== Objective ===
+=== Process ===
+=== Results ===
+=== Conclusion ===
