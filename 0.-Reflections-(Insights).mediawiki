@@ -2,6 +2,10 @@
 
 __TOC__
 
+=== 0.4 💡 The arbitrariness of P-value cutoffs ===
+<b>04/02/2021</b><br>
+I do find it interesting how we (as in scientists) have decided that 0.05 is the standard cutoff for P-values. It has always struck me as odd that a value of 0.05000001 is somehow <i>not</i> significant when 0.05 <i>is</i> significant. I guess what we're really doing is applying a discrete cutoff to a continuous distribution, which is why some of this seems so arbitrary. In the end, this arbitrary P-value does often give us reasonable results, but I just wonder if somehow we're missing out on data with this method, and I do wonder if there is any better alternative.
+
 === 0.3 💡 Databases, databases, databases... ===
 <b>03/29/2021</b><br>
 From this course, BCH442, and my own research projects, it seems that there is a near endless number of biological databases for nearly any purpose under the sun. There are databases for specific species, for specific pathways, for pathways themselves, for interactions, for interactions between pathways, etc etc etc. While it's great that there is so much biological data available for free online, it can make finding exactly what you want challenging at times. I would certainly appreciate a few more consolidated databases, especially for more niche subjects. But I guess that by their very nature, niche subjects will have limited support for this kind of endeavor. Perhaps we should build a database of databases? (kidding)
