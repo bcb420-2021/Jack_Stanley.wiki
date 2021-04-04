@@ -7,6 +7,9 @@ __TOC__
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#non-thresholded-gene-set-enrichment-analysis
 === Objective ===
 Attempt to see if there are any significant differences in these ranked enrichment results compared to the thresholded results. Make not of any interesting similarities or differences.
+=== Process ===
+=== Results ===
+=== Conclusion ===
 
 == 9.1 Introduction ==
 * Date started: 04/01/2021
