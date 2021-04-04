@@ -1,12 +1,22 @@
 [[Journal| ← Journal]]
 
 __TOC__
+== 9.2 Non-thresholded Gene set Enrichment Analysis ==
+* Date started: 04/03/2021
+* Date completed: 04/04/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#non-thresholded-gene-set-enrichment-analysis
+=== Objective ===
+Attempt to see if there are any significant differences in these ranked enrichment results compared to the thresholded results. Make not of any interesting similarities or differences.
 
 == 9.1 Introduction ==
 * Date started: 04/01/2021
-* Date completed: 04/01/2021
+* Date completed: 04/02/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233
 === Objective ===
+This introduction should provide a brief overview of what was done in Assignments 1 & 2. Ideally, it should be possible to understand everything in this assignment without having read the previous two assignments.
 === Process ===
+Start by summarizing what the data is and how it was collected; give details on the replicates and the treatments and explain the purpose of the experiment. Next, explain the normalization procedures undertaken in the first assignment, and include a few figures to show that normalization was indeed successful. Finally, summarize the techniques and findings in the second assignment. Talk about the rationale for using certain methods for thresholded over-representation analysis. Then talk about the actual results of this thresholded over-representation analysis.
 === Results ===
+No real results to report here; I have successfully summarized the previous two assignments. I decided to condense my Assignment 1 summary in order to save on space and make it easier to read...that left a bit more space to talk about the real results from Assignment 2. I ended up only including box plots and an MDS plot to show the distribution of my replicates and treatments, and I decided not to repeat the ORA figures from Assignment 2, as this would severely clutter up this intro section.
 === Conclusion ===
+All in all, I think this introduction should be a good bit of background info for the analyses that I will run later on in the assignment.
