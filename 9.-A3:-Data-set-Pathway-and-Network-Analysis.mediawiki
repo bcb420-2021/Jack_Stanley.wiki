@@ -1,6 +1,15 @@
 [[Journal| ← Journal]]
 
 __TOC__
+== 9.3 Visualize Using Cytoscape ==
+* Date started: 04/04/2021
+* Date completed: 04/05/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#visualize-your-gene-set-enrichment-analysis-in-cytoscape
+=== Objective ===
+=== Process ===
+=== Results ===
+=== Conclusion ===
+
 == 9.2 Non-thresholded Gene set Enrichment Analysis ==
 * Date started: 04/03/2021
 * Date completed: 04/04/2021
