@@ -3,11 +3,12 @@
 __TOC__
 == 9.3 Visualize Using Cytoscape ==
 * Date started: 04/04/2021
-* Date completed: 04/05/2021
+* Date completed: 04/06/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#visualize-your-gene-set-enrichment-analysis-in-cytoscape
 === Objective ===
 Here, we are going to create an enrichment map that should create an interesting network of linked genesets. I will also be creating a "theme network".
 === Process ===
+From within GSEA, you can actually open each run directly in Cytoscape. After doing that, take a screenshot of the untouched gene network, just to get a sense of the shape of the networks. Next, 
 === Results ===
 === Conclusion ===
 
