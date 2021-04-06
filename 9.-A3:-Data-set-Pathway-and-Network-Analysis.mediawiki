@@ -1,6 +1,12 @@
 [[Journal| ← Journal]]
 
 __TOC__
+
+== 9.4 Interpretation and Detailed Result ==
+* Date started: 04/06/2021
+* Date completed: 04/06/2021
+* Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#interpretation-and-detailed-view-of-results
+
 == 9.3 Visualize Using Cytoscape ==
 * Date started: 04/04/2021
 * Date completed: 04/06/2021
@@ -8,9 +14,17 @@ __TOC__
 === Objective ===
 Here, we are going to create an enrichment map that should create an interesting network of linked genesets. I will also be creating a "theme network".
 === Process ===
-From within GSEA, you can actually open each run directly in Cytoscape. After doing that, take a screenshot of the untouched gene network, just to get a sense of the shape of the networks. Next, 
+From within GSEA, you can actually open each run directly in Cytoscape. After doing that, take a screenshot of the untouched gene network, just to get a sense of the shape and connectedness of the networks. Next, use the AutoAnnotate plugin in Cytoscape to create annotated geneset clusters. Make sure to filter out irrelevant terms like "gobp". Then, collapse these annotations into a "theme network" to better visualize the connections between each of the genesets. Study these results, and compare them to the GSEA analysis. 
+
+Hopefully we get some additional terms or interactions that might not have been prominent in the GSEA.
 === Results ===
+Well, I decided to raise the Cytoscape FDR to 0.5 (or else we'd get basically nothing). As well, I tried a P-value threshold of only 0.05, but I got a lot of irrelevant results with metabolism genes dominating. Thus, I made it more stringent and lowered the P-value threshold to 0.005, which alleviated the issue and gave me more relevant results.
+
+Similarly to the GSEA, I had some translational clusters in the low glucose. But, I also had a lot more nucleus-associated annotations than I was expecting. The recurrent low glucose was not terribly helpful. I didn't get *any* upregulated genes hear because they all had an FDR of 1.0! The downregulated ones also seemed to be fairly irrelevant. But, the antecedent low glucose treatment yielded some pretty neat results. There was a good mix of upregulated and downregulated genes (likely because this is more of a transitionary treatment), and we actually had some novel annotations here. Similarly to what we've seen all along, the low glucose results seemed to be removed, but we did have some upregulation of mitochondrial genes, which I hadn't seen before but does make sense.
+
+All in all, a pretty interesting analysis providing some helpful new context.
 === Conclusion ===
+I definitely have enough info to more or less confirm my hypothesized mechanism. I'll also take a deeper dive on a particular gene cluster using GeneMANIA.
 
 == 9.2 Non-thresholded Gene set Enrichment Analysis ==
 * Date started: 04/03/2021
