@@ -2,6 +2,10 @@
 
 __TOC__
 
+=== 0.6 💡 Networks look cool, and are functional ===
+<b>04/05/2021</b><br>
+I've always found it really neat that graph networks are visually (qualitatively) useful for our understanding, but they are also mathematically insightful as well. It's not often that a bioinformatic abstraction is so easily applicable in a quantitative context. It's all very intuitive but also quite powerful at the same time to view interactions as various branches in a graph. Neat.
+
 === 0.5 💡 So many irrelevant GSEA results... ===
 <b>04/05/2021</b><br>
 Something I've noticed after running a few enrichments (both ranked and thresholded) is that there seem to be a large number of completely irrelevant results. I mean, I'll be looking at astrocyte cells, and it will give me genesets for Covid and various other diseases. It doesn't make a lot of sense to me. Perhaps it's just a very low score for everything as a whole? This is probably the most likely explanation, as I typically see this behaviour with gene lists without a very strong signal in favour of a particular geneset. 
