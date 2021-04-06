@@ -6,6 +6,7 @@ __TOC__
 * Date completed: 04/05/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#visualize-your-gene-set-enrichment-analysis-in-cytoscape
 === Objective ===
+Here, we are going to create an enrichment map that should create an interesting network of linked genesets. I will also be creating a "theme network".
 === Process ===
 === Results ===
 === Conclusion ===
@@ -17,8 +18,21 @@ __TOC__
 === Objective ===
 Attempt to see if there are any significant differences in these ranked enrichment results compared to the thresholded results. Make not of any interesting similarities or differences.
 === Process ===
+Start by downloading the following packages:
+*[https://cytoscape.org/ Cytoscape]
+*[http://www.gsea-msigdb.org/gsea/downloads.jsp GSEA]
+
+So I'll attempt the "on the fly" approach to running my analysis through these applications. This is basically just bypassing the GUI for these programs and interfacing with them directly from R. To do this, we need a different [Docker image https://hub.docker.com/r/risserlin/em_base_image]. Set it up using the following code: 
+<pre>
+docker run -v ${PWD}:/home/rstudio/projects -e PASSWORD=password -p 8787:8787 --add-host "localhost:###.###.###.###" risserlin/em_base_image
+</pre>
+Next follow the tutorial on the [https://baderlab.github.io/Cytoscape_workflows/EnrichmentMapPipeline/Protocol2_createEM.html Enrichment Map analysis pipeline], and work the example. Afterwards, analyzing my own data is fairly plug and play. Simply use the ranked gene list file, and run a pre-ranked analysis in GSEA. For this, the "Max size" should be 200 and the "Min size" should be 15; this will allow us to get fairly specific and relevant genesets. The geneset that I used was packaged from within GSEA. I used the GO biological process annotations again to keep everything comparable, and the version number is 7.4.
 === Results ===
+Unfortunately it seems that my (Windows) machine did not play nicely with this EM Docker image. It was incredibly slow, eating up a lot of my ram, and the GSEA took a VERY long time to run. I decided to forgo the "on the fly" approach and simply use the GUI in order to avoid too much hassle and difficulty.
+
+After running everything through the GSEA GUI (linked above), I had fairly similar results to my thresholded analysis. We had lots of downregulation of ER ribosomal translation in the low glucose and recurrent low glucose treatments, and the antecedent low glucose treatment saw the reverse. Interestingly, there were a lot more strange irrelevant results here compared to the thresholded analysis. Things like "wound healing" and "ovulation", which makes no sense considering we are looking at astrocyte cells.
 === Conclusion ===
+I think it's encouraging that we got fairly similar results with the thresholded and ranked enrichment analyses; hopefully the Cytoscape Enrichment Maps are equally as informative.
 
 == 9.1 Introduction ==
 * Date started: 04/01/2021
