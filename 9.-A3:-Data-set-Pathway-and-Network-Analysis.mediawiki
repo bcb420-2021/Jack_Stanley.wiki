@@ -6,6 +6,31 @@ __TOC__
 * Date started: 04/06/2021
 * Date completed: 04/06/2021
 * Reference: https://github.com/bcb420-2020/General_Course_Info/wiki/Assignment%233#interpretation-and-detailed-view-of-results
+=== Objective ===
+Interpret the results here in the context of all our previous analyses. Go even deeper with a network analysis of a particular cluster and geneset, and the genes within it.
+=== Process ===
+First, simply interpret these findings here and from the previous few assignments. Try and find existing literature to support the conclusions drawn here. Propose a model that fits with the results.
+
+Next, use the GeneMANIA tool from within Cytoscape to look more closely at a specific annotation or pathway. Attempt to add the original P-values and count scores for each gene. Analyze these results, and fit them into the model proposed above.
+=== Results ===
+Well, I think I have a pretty good idea of what's going on now. I summarized my thoughts in the assignment and I'll reproduce that summary here:
+* Low glucose shock: URP is initiated, downregulating ER protein localization and ER associated protein synthesis. Stress response genes are upregulated, and genes dealing with cell growth and proliferation are put on hold during this time. Metabolic genes are also downregulated to some degree to account for the lack of nutrients.
+* Frequent low glucose: We still have activation of the URP, however we see less expression of stress response, as the effects are becoming entrenched on the cell.
+* Recovery from low glucose: We see a near total reversal to the response described above. We now have an upregulation of ER localization and ER translation genes, and a distinct downregulation of stress response genes. It seems that some mitochondrial associated genes are ramped back up, along with metabolic genes. Finally, cell growth and proliferation genes are also enhanced, to take advantage of the new influx of nutrients into the cell.
+
+Now, with that model, I did a deeper dive on the ""nuclear transcribed protein" cluster using GeneMANIA. There were a heck of a lot of genes here, so it wasn't super informative, but it did reveal that this cluster is very highly interconnected. Finally, I looked even more closely at the HSPA5 gene, which was implicated in the original paper as well. I looked at the closest 20 interacting genes with HSPA5, and a lot of them dealt with stress sensing and ER chaperoning, which makes sense considering all we've seen here.
+
+Unfortunately I wasn't able to add in P-value and raw count annotations to these graphs; I tried to figure it out, but I just couldn't seem to get it to work in Cytoscape. Argh :/...
+
+My final notebook can be compiled using the following command in Powershell:
+<pre>
+docker run --rm -it -v ${PWD}:/home/rstudio/projects --user rstudio risserlin/bcb420-base-image /usr/local/bin/R -e "rmarkdown::render('/home/rstudio/projects/A3_jackstanley.Rmd',output_file='/home/rstudio/projects/A3_jackstanley.html')"
+</pre>
+
+Finalized notebook link (right click, "save as" to download): https://github.com/bcb420-2021/Jack_Stanley/raw/main/A3_jackstanley.html
+=== Conclusion ===
+All in all, a really cool journey taking RNASeq results from start to finish. Definitely learned a lot, and I verified the original authors' hypothesis, which means I did something right. I've never worked with RNASeq data before, but now I see that there is certainly a lot you can do with it.  
+
 
 == 9.3 Visualize Using Cytoscape ==
 * Date started: 04/04/2021
