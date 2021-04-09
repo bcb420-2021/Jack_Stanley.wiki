@@ -2,6 +2,10 @@
 
 __TOC__
 
+=== 0.8 💡 Applying RNASeq analysis techniques to other use cases ===
+<b>04/09/2021</b><br>
+I've been thinking about the mechanics of RNASeq analysis, and at its core, it is actually a fairly straightforward process. You have a control, and then statistically you see if any particular elements are significantly different from that control (whether higher or lower). I was thinking that you could possibly use this sort of analysis for cell shape or maybe actin structure. Instead of lists of genes and expression values, you could have a list of coordinates for each particular filament or cell marker. Then you could compare conditions and see the changes in cell shape based on condition. Maybe that won't work well, or maybe it's uninformative. Not sure.
+
 === 0.7 💡 The real purpose of RNASeq studies... ===
 <b>04/09/2021</b><br>
 After finishing up my last assignment, I've been thinking that RNASeq studies, while a trove of information about the particular state a cell is in, really can't tell you anything definitively. Most of my analysis has been proposing more hypotheses and postulating about what a particular mechanism *could* be. I guess this makes sense, because all RNASeq tells you is that a particular gene is being expressed more or less than it usually is under standard conditions. It certainly cannot tell you *why* this over or under expression occurs. Thus, RNASeq is a great sort of launching off point or screening tool for mechanisms to investigate further. For example, a few genes controlling ER translation are prominent in my data set, indicating that perhaps I should do more specific experiments with them. It's good to know the inferential limitations of certain techniques.
